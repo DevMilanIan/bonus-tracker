@@ -14,47 +14,1859 @@
   },
   "leads": [
     {
-      "url": "https://www.doctorofcredit.com/ia-ne-cobalt-credit-union-1200-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://www.schwab.com/investing-starter-kit",
+      "channels": [
+        "Brokerage",
+        "Free stock",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://getbonusboard.com/free-stock-sign-up-bonuses/",
+        "https://getbonusboard.com/low-deposit-sign-up-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 50,
+      "listedMax": 50,
+      "page": "Read",
+      "fundingHint": 50,
+      "daysHint": 30,
+      "rewardHint": 50,
+      "priority": "Review first",
+      "listed": true
     },
     {
-      "url": "https://www.doctorofcredit.com/san-diego-ca-mypoint-credit-union-500-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://www.betterment.com/legal/offers/new-customer-tiered-investing-q1-2027",
+      "channels": [
+        "Brokerage",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500,
+      "listedMax": 2500,
+      "page": "Read",
+      "priority": "Small deposit"
     },
     {
-      "url": "https://www.doctorofcredit.com/ma-fidelity-bank-up-to-250-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://account.chase.com/consumer/banking/savingsoffer",
+      "channels": [
+        "No payroll",
+        "Savings"
+      ],
+      "sources": [
+        "https://getbonusboard.com/no-direct-deposit-bonuses/",
+        "https://getbonusboard.com/savings-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 200,
+      "page": "Needs review",
+      "priority": "Review terms"
     },
     {
-      "url": "https://www.doctorofcredit.com/il-in-branch-only-hometown-national-bank-200-checking-100-savings-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://accountoffers.wellsfargo.com/welcomebonus",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 500,
+      "priority": "Review terms",
+      "listed": true
     },
     {
-      "url": "https://www.doctorofcredit.com/co-only-minnequa-works-credit-union-250-business-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://marketplace.southernminn.com/places/view/14105/ccf_bank.html",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 300,
+      "priority": "Review terms"
     },
     {
-      "url": "https://www.doctorofcredit.com/ca-cathedal-city-only-sun-community-federal-credit-union-250-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://www.4frontcu.com/4front-400",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 400,
+      "priority": "Review terms"
     },
     {
-      "url": "https://www.doctorofcredit.com/ct-select-counties-in-ny-only-newtown-savings-bank-nsb-500-business-checking-bonus/",
-      "published": "2026-12-20",
-      "status": "Unverified"
+      "url": "https://www.aaacu.com/become-a-member",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 275,
+      "priority": "Review terms",
+      "listed": true
     },
     {
-      "url": "https://www.doctorofcredit.com/ct-ma-nh-ri-brightbridge-credit-union-250-checking-bonus/",
+      "url": "https://www.capitalone.com/bank/debit250",
+      "channels": [
+        "Checking",
+        "No payroll"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://getbonusboard.com/no-direct-deposit-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 250,
+      "page": "Needs review",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.capitalone.com/bank/offer300",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 300,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.ccfinancial.com/move",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 300,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.chase.com/personal/offers/chase-total-checking-account-offer",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 400,
+      "priority": "Review terms",
+      "listed": true
+    },
+    {
+      "url": "https://www.chase.com/personal/offers/checking-and-savings",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 900,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.chase.com/personal/offers/checking-tier",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 900,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.commercebank.com/personal/2026/W5/1000checking",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 1000,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.cuone.org/cash-back-checking-rewards",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 200,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "published": "2026-12-21",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ca-cathedal-city-only-sun-community-federal-credit-union-250-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
       "published": "2026-12-20",
-      "status": "Unverified"
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/chase-900-checking-bonus-10000-direct-deposit-required",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-10-11",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ct-ma-nh-ri-brightbridge-credit-union-250-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/il-in-branch-only-hometown-national-bank-200-checking-100-savings-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ma-fidelity-bank-up-to-250-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ny-great-erie-federal-credit-union-200-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/oh-truecore-federal-credit-union-200-400-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/san-diego-ca-mypoint-credit-union-500-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/square-cash-debit-card-cash-boost-get-cash-back-on-categories-specific-merchants",
+      "channels": [
+        "Fintech"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/cash-app/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-12",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required",
+      "channels": [
+        "Bank news",
+        "Fintech"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/",
+        "https://www.doctorofcredit.com/tag/sofi/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-22",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/targeted-chase-900-checking-savings-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-10-02",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/tx-only-tdecu-100-checking-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-12-20",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/wells-fargo-premier-2500-bank-or-investing-bonus-requires-250000-in-cash-assets",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "published": "2026-11-11",
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.everwisecu.com/get250-em",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 250,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.firstmerchants.com/ntb/offerprosperplus",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 600,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.flagstar.com/personal/bank/promo/checking/cash-offer.html",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 500,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.fourleaffcu.com/queens-open-an-account",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedMax": 550,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.horizonbank.com/indygo2026",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 250,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.key.com/personal/checking/checking-account-bonus-offers.html",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 500,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.percapita.com/en/earn300",
+      "channels": [
+        "Bank deposits",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 300,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.sofi.com/banking",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 400,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://www.wingscu.com/checking26",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedMax": 500,
+      "priority": "Review terms"
+    },
+    {
+      "url": "https://account.chase.com/consumer/banking/checkingandsavingsoffer",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 10000,
+      "listedMax": 900,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://accountoffers.wellsfargo.com/checkingoffer",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 1000,
+      "listedMax": 325,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://accountoffers.wellsfargo.com/premierupgrade2",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedFunding": 250000,
+      "listedMax": 3500,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://albert.com/apply/stock-offer-200",
+      "channels": [
+        "Brokerage",
+        "Free stock"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://getbonusboard.com/free-stock-sign-up-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedFunding": 1000,
+      "listedMax": 200,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://banking.citi.com/cbol/OM/checking/direct-deposit-offer/default.htm",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 325,
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://banking.citi.com/cbol/OM/checking/tiered/featured-offers/default.htm",
+      "channels": [
+        "Checking",
+        "No payroll"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://getbonusboard.com/no-direct-deposit-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 4000,
+      "page": "Needs review",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://figfcu.org/checking-google",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 15000,
+      "listedMax": 250,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://go.psecu.com/promo",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 1000,
+      "listedMax": 300,
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://help.public.com/en/articles/12293706-cash-bonus-to-transfer-1-match-to-transfer-your-account",
+      "channels": [
+        "Brokerage",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/"
+      ],
+      "flags": [
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 5000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://info.communitychoicecu.com/stars-stripes-and-stadium-bites",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 100,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://promotions.bankofamerica.com/en/offers/chooseyourchecking500100",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 10000,
+      "listedMax": 500,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://public.com/transfer-account",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "conditions"
+      ],
+      "status": "Unverified",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://resources.bankofamerica.com/private/render-resource/740f727744834ebc9afc113707a31ed2",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 500,
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://robinhood.com/us/en/support/articles/ira-match-faq",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "conditions"
+      ],
+      "status": "Unverified",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://robinhood.com/us/en/support/articles/open-account-pick-your-stock",
+      "channels": [
+        "Brokerage",
+        "Free stock",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://getbonusboard.com/free-stock-sign-up-bonuses/",
+        "https://getbonusboard.com/low-deposit-sign-up-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "variable"
+      ],
+      "status": "Unverified",
+      "listedMax": 200,
+      "page": "Needs review",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://support.sofi.com/hc/en-us/articles/sofi-invest-promotions-summary",
+      "channels": [
+        "Brokerage",
+        "Free stock",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://getbonusboard.com/free-stock-sign-up-bonuses/",
+        "https://getbonusboard.com/low-deposit-sign-up-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions",
+        "variable"
+      ],
+      "status": "Unverified",
+      "listedFunding": 50,
+      "listedMax": 3000,
+      "page": "Read",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://tastytrade.com/promotions",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://us.cibc.com/en/personal/checking.html",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 200,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://us.etrade.com/promo/brokerage",
+      "channels": [
+        "Brokerage",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/",
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 10000,
+      "listedFunding": 1000,
+      "atMinimum": 50,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://us.etrade.com/promo/retirement",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "atMinimum": 50,
+      "listedFunding": 1000,
+      "listedMax": 10000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 350,
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://www.affinityfcu.com/refer",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500,
+      "listedMax": 100,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.ally.com/go/invest/300-bonus-offer",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 300,
+      "atMinimum": 100,
+      "listedFunding": 5000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.ally.com/go/invest/promotion/ira-match-bonus",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 5000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.americanexpress.com/en-us/banking/checking-account",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 300,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.associatedbank.com/growyourbonus",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 10000,
+      "listedMax": 600,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.bmo.com/en-us/main/personal/checking-accounts/digital-offer",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 600,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.chase.com/personal/investments/online-investing/offers",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "atMinimum": 50,
+      "listedFunding": 5000,
+      "listedMax": 1000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.chime.com",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500,
+      "listedMax": 350,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.chime.com/join/promos/intro-offer-v2b",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 350,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.citi.com/banking/special-offers",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 3000,
+      "listedMax": 325,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.citizensbank.com/promo/checking/drc-2026-q4.aspx",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 1000,
+      "listedMax": 400,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.dfcufinancial.com/Open-An-Account/Referlive",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 100,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/netspend-200-checking-bonus",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 400,
+      "listedMax": 200,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus",
+      "channels": [
+        "Bank deposits",
+        "Bank news"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json",
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 9500,
+      "listedMax": 350,
+      "published": "2026-12-19",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/targeted-american-express-high-yield-savings-account-350-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [
+        "check tiers",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "published": "2026-11-05",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/targeted-paypal-earn-up-to-100-for-receiving-direct-deposits-1-of-direct-deposits",
+      "channels": [
+        "Fintech"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/paypal/feed/"
+      ],
+      "flags": [
+        "check tiers",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "published": "2026-10-13",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/targeted-u-s-bank-smartly-savings-500-bonus",
+      "channels": [
+        "Bank news"
+      ],
+      "sources": [
+        "https://www.doctorofcredit.com/tag/bank-bonus/feed/"
+      ],
+      "flags": [
+        "restricted"
+      ],
+      "status": "Unverified",
+      "published": "2026-11-11",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.fourleaffcu.com/ppc/checking-promo-550",
+      "channels": [
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 350,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.huntington.com/checking-account-promotions-bonuses-offers",
+      "channels": [
+        "Bank deposits",
+        "Checking",
+        "No payroll"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://getbonusboard.com/no-direct-deposit-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 600,
+      "page": "Needs review",
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://www.merrilledge.com/offers/600",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "atMinimum": 100,
+      "listedFunding": 20000,
+      "listedMax": 600,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.merrilledge.com/offers/retirement-600",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 600,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.moneylion.com/legal/referrals-terms-and-conditions",
+      "channels": [
+        "Fintech"
+      ],
+      "sources": [
+        "https://www.moneylion.com/legal/referrals-terms-and-conditions"
+      ],
+      "flags": [
+        "check recipient terms",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.moomoo.com/us/support/topic4_755",
+      "channels": [
+        "Brokerage",
+        "Free stock"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://getbonusboard.com/free-stock-sign-up-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "atMinimum": 30,
+      "listedFunding": 500,
+      "listedMax": 1000,
+      "page": "Read",
+      "rewardHint": 20,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.navyfederal.org/campaigns/checking/a33580-checking-offer.html",
+      "channels": [
+        "Bank deposits",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500,
+      "listedMax": 400,
+      "page": "Read",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.oldnational.com/personal/our-best-offers",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedMax": 600,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.pfcu4me.com/About-Us/Refer-a-Friend-Program",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 100,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.pnc.com/en/personal-banking/banking/checking/bonus-offer.html",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 5000,
+      "listedMax": 400,
+      "priority": "Conditional",
+      "listed": true
+    },
+    {
+      "url": "https://www.schwab.com/refer-a-friend",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500000,
+      "listedMax": 1000,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.schwab.com/referral",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://getbonusboard.com/best-brokerage-account-bonuses/",
+        "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "listedMax": 1000,
+      "listedFunding": 25000,
+      "atMinimum": 100,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.sofi.com/banking/checking-offer",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 5000,
+      "listedMax": 400,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.sofi.com/terms-of-use",
+      "channels": [
+        "Fintech"
+      ],
+      "sources": [
+        "https://www.sofi.com/terms-of-use/"
+      ],
+      "flags": [
+        "check recipient terms",
+        "restricted"
+      ],
+      "status": "Unverified",
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.tradestation.com/promo/tradingwalk",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedFunding": 5000,
+      "listedMax": 3500,
+      "atMinimum": 150,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.usbank.com/splash/checking/2026-q4-digital-checking-offer.html",
+      "channels": [
+        "Bank deposits",
+        "Checking"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers",
+        "payroll"
+      ],
+      "status": "Unverified",
+      "listedFunding": 8000,
+      "listedMax": 450,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://www.webull.com/help/faq/11063-Benefits-with-Premium",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers",
+        "conditions"
+      ],
+      "status": "Unverified",
+      "listedMax": 2500,
+      "priority": "Conditional"
+    },
+    {
+      "url": "https://banking.citi.com/cbol/investment/cpwm/default.htm",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 50000,
+      "listedMax": 5000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://banking.us.barclays/tiered-savings.html",
+      "channels": [
+        "Bank deposits",
+        "No payroll",
+        "Savings"
+      ],
+      "sources": [
+        "https://getbonusboard.com/no-direct-deposit-bonuses/",
+        "https://getbonusboard.com/savings-account-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 25000,
+      "listedMax": 200,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://ndcdyn.interactivebrokers.com/aces/Agreement/AgreementVersion/4841",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 300000,
+      "listedMax": 1000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.ameriprise.com/products/ameriprise-bank/savings",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 200000,
+      "listedMax": 1750,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.capitalone.com/bank/bonus1500",
+      "channels": [
+        "Bank deposits",
+        "No payroll",
+        "Savings"
+      ],
+      "sources": [
+        "https://getbonusboard.com/no-direct-deposit-bonuses/",
+        "https://getbonusboard.com/savings-account-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 100000,
+      "listedMax": 1500,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.chase.com/personal/investments/offers",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 5000,
+      "listedMax": 1000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.cit.com/cit-bank/invest/self-directed-investing",
+      "channels": [
+        "Brokerage",
+        "Small deposits"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+        "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 1000,
+      "listedMax": 750,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.citi.com/investing/personal-wealth-management/offers",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://getbonusboard.com/best-brokerage-account-bonuses/"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "atMinimum": 100,
+      "listedFunding": 10000,
+      "listedMax": 1000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.connexuscu.org/earnmore",
+      "channels": [
+        "Bank deposits",
+        "Checking",
+        "No payroll"
+      ],
+      "sources": [
+        "https://getbonusboard.com/bank-checking-bonuses/",
+        "https://getbonusboard.com/no-direct-deposit-bonuses/",
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 15000,
+      "listedMax": 300,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/citi-300-checking-bonus",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 1000000,
+      "listedMax": 4000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.merrilledge.com/offers/pr1000",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 20000,
+      "listedMax": 1000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.moomoo.com/us/support/topic4_603",
+      "channels": [
+        "Brokerage"
+      ],
+      "sources": [
+        "https://bonusfolio.com/guides/best-brokerage-bonuses/"
+      ],
+      "flags": [],
+      "status": "Unverified",
+      "listedFunding": 20000,
+      "listedMax": 600,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.raisin.com/en-us/stack",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 200000,
+      "listedMax": 1000,
+      "priority": "Higher funding"
+    },
+    {
+      "url": "https://www.us.hsbc.com/checking-accounts/campaigns/premier-relationship",
+      "channels": [
+        "Bank deposits"
+      ],
+      "sources": [
+        "https://referralfacts.com/data/bank-account-bonuses.json"
+      ],
+      "flags": [
+        "check tiers"
+      ],
+      "status": "Unverified",
+      "listedFunding": 500000,
+      "listedMax": 3000,
+      "priority": "Higher funding"
     }
   ],
   "feedStatus": "Read",
+  "scans": [
+    {
+      "channel": "Brokerage",
+      "source": "https://bonusfolio.com/guides/best-brokerage-bonuses/",
+      "status": "Read",
+      "rows": 17
+    },
+    {
+      "channel": "Small deposits",
+      "source": "https://bonusfolio.com/guides/low-minimum-deposit-bonuses/",
+      "status": "Read",
+      "rows": 6
+    },
+    {
+      "channel": "Checking",
+      "source": "https://getbonusboard.com/bank-checking-bonuses/",
+      "status": "Read",
+      "rows": 24
+    },
+    {
+      "channel": "Brokerage",
+      "source": "https://getbonusboard.com/best-brokerage-account-bonuses/",
+      "status": "Read",
+      "rows": 19
+    },
+    {
+      "channel": "Free stock",
+      "source": "https://getbonusboard.com/free-stock-sign-up-bonuses/",
+      "status": "Read",
+      "rows": 10
+    },
+    {
+      "channel": "Small deposits",
+      "source": "https://getbonusboard.com/low-deposit-sign-up-bonuses/",
+      "status": "Read",
+      "rows": 4
+    },
+    {
+      "channel": "No payroll",
+      "source": "https://getbonusboard.com/no-direct-deposit-bonuses/",
+      "status": "Read",
+      "rows": 7
+    },
+    {
+      "channel": "Savings",
+      "source": "https://getbonusboard.com/savings-account-bonuses/",
+      "status": "Read",
+      "rows": 3
+    },
+    {
+      "channel": "Bank deposits",
+      "source": "https://referralfacts.com/data/bank-account-bonuses.json",
+      "status": "Read",
+      "rows": 44
+    },
+    {
+      "channel": "Brokerage",
+      "source": "https://savingsandbonuses.com/guides/best-brokerage-sign-up-bonuses",
+      "status": "Read",
+      "rows": 6
+    },
+    {
+      "channel": "Bank news",
+      "source": "https://www.doctorofcredit.com/category/bank-account-bonuses/feed/",
+      "status": "Read",
+      "rows": 10
+    },
+    {
+      "channel": "Bank news",
+      "source": "https://www.doctorofcredit.com/tag/bank-bonus/feed/",
+      "status": "Read",
+      "rows": 6
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.doctorofcredit.com/tag/cash-app/feed/",
+      "status": "Read",
+      "rows": 1
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.doctorofcredit.com/tag/fintech/feed/",
+      "status": "No matches",
+      "rows": 0
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.doctorofcredit.com/tag/paypal/feed/",
+      "status": "Read",
+      "rows": 1
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.doctorofcredit.com/tag/sofi/feed/",
+      "status": "Read",
+      "rows": 1
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.doctorofcredit.com/tag/venmo/feed/",
+      "status": "No matches",
+      "rows": 0
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.moneylion.com/legal/referrals-terms-and-conditions",
+      "status": "Read",
+      "rows": 1
+    },
+    {
+      "channel": "Fintech",
+      "source": "https://www.sofi.com/terms-of-use/",
+      "status": "Read",
+      "rows": 1
+    }
+  ],
+  "attribution": "Bank data from ReferralFacts.com (https://referralfacts.com/bank-account-churning-bonuses/). See source URLs for other publishers.",
   "baseline": {
     "https://www.ccfinancial.com/75-years-of-cornerstone": "cb8b119e8f4aa72997a4979229eb25d73c618196623ba7dfe087273d40c5db0a",
     "https://www.ccfinancial.com/assets/files/kJFoOWyF/Cornerstone%20Service%20Charges%202026.pdf": "11c64e63c962915cde9c797d4338e5247cf3e4df0bb604206a8cb2791293e23a",

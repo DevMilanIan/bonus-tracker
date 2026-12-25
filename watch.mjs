@@ -2,20 +2,19 @@
 // Remove a URL's baseline from watch.json after manual review to rebaseline it.
 import { readFile, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
-
-const catalog = JSON.parse(await readFile('offers.json', 'utf8'))
-const offers = Array.isArray(catalog) ? catalog : catalog.offers ?? catalog
-const entries = Object.entries(offers).filter(([,offer])=>!offer.archiveOnly)
-if (!entries.length || entries.some(([, offer]) => !offer.source)) throw Error('Check offers.json structure')
-let previous = {}
-try {
-  previous = JSON.parse(await readFile('watch.json', 'utf8'))
-} catch (error) {
-  if (error.code !== 'ENOENT') throw error
-}
+import { discover, markExisting } from './discover.mjs'
 
 const checked = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York' }).format(new Date())
-const hash = data => createHash('sha256').update(data).digest('hex')
+const research = await discover(download,checked)
+if(process.argv.includes('--discover-only')){
+  // No catalog, previous results, or writes in this mode.
+  console.log(JSON.stringify(research))
+  process.exitCode=0
+}else{
+  await monitor()
+}
+
+function hash(data){return createHash('sha256').update(data).digest('hex')}
 async function download(url) {
   if (new URL(url).protocol !== 'https:') throw Error('HTTPS required')
   const res = await fetch(url, {
@@ -46,54 +45,53 @@ function fingerprint(bytes) {
   return hash([...new Set(terms)].sort().join('\n'))
 }
 
-const urls = [...new Set(entries.flatMap(([, o]) => [o.source, o.feeSource]).filter(Boolean))]
-const baseline = Object.create(null)
-const results = new Map()
-for (const url of urls) {
-  const prior = previous.baseline?.[url]
+async function monitor(){
+  const catalog = JSON.parse(await readFile('offers.json', 'utf8'))
+  const offers = Array.isArray(catalog) ? catalog : catalog.offers ?? catalog
+  const entries = Object.entries(offers).filter(([,offer])=>!offer.archiveOnly)
+  if (!entries.length || entries.some(([, offer]) => !offer.source)) throw Error('Check offers.json structure')
+  let previous = {}
   try {
-    const digest = fingerprint(await download(url))
-    baseline[url] = prior || digest
-    results.set(url, prior && prior !== digest ? 'changed' : 'readable')
-  } catch {
-    if (prior) baseline[url] = prior
-    results.set(url, 'unavailable')
+    previous = JSON.parse(await readFile('watch.json', 'utf8'))
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error
   }
-}
 
-const flags = Object.create(null)
-for (const [id, offer] of entries) {
-  const statuses = [results.get(offer.source), results.get(offer.feeSource)]
-  const notes = []
-  if (statuses.includes('changed')) notes.push('Possible terms change')
-  if (statuses.includes('unavailable')) notes.push('Source inaccessible')
-  if (/^\d{4}-\d{2}-\d{2}$/.test(offer.ends)) {
-    const days = (Date.parse(offer.ends) - Date.parse(checked)) / 86400000
-    if (days <= 14) notes.push(days < 0 ? 'Listed deadline passed' : 'Listed deadline within 14 days')
+  const urls = [...new Set(entries.flatMap(([, o]) => [o.source, o.feeSource]).filter(Boolean))]
+  const baseline = Object.create(null)
+  const results = new Map()
+  for (const url of urls) {
+    const prior = previous.baseline?.[url]
+    try {
+      const digest = fingerprint(await download(url))
+      baseline[url] = prior || digest
+      results.set(url, prior && prior !== digest ? 'changed' : 'readable')
+    } catch (error) {
+      if(error instanceof ReferenceError||error instanceof SyntaxError)throw error
+      if (prior) baseline[url] = prior
+      results.set(url, 'unavailable')
+    }
   }
-  if (notes.length) flags[id] = notes.join(' · ')
-}
 
-// Keep only canonical article paths and dates. Feed content is never rendered.
-const feed = 'https://www.doctorofcredit.com/category/bank-account-bonuses/feed/'
-let leads = []
-let feedStatus = 'Unavailable'
-try {
-  const xml = (await download(feed)).toString()
-  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)]
-  if (!items.length) throw Error('Missing items')
-  for (const [, item] of items) {
-    const url = item.match(/<link>\s*(https:\/\/www\.doctorofcredit\.com\/[a-z0-9-]+\/)\s*<\/link>/i)?.[1]
-    const date = Date.parse(item.match(/<pubDate>([^<]+)<\/pubDate>/i)?.[1])
-    if (!url || !Number.isFinite(date) || date > Date.now() || date < Date.now() - 21 * 86400000) continue
-    if (!/checking|savings|bank-|credit-union|money-market/.test(url) || !/bonus|offer|promotion/.test(url)) continue
-    leads.push({ url, published: new Date(date).toISOString().slice(0, 10), status: 'Unverified' })
-    if (leads.length === 8) break
+  if([...results.values()].every(v=>v==='unavailable'))throw Error('No readable sources. Retaining the previous scan.')
+  const flags = Object.create(null)
+  for (const [id, offer] of entries) {
+    const statuses = [results.get(offer.source), results.get(offer.feeSource)]
+    const notes = []
+    if (statuses.includes('changed')) notes.push('Possible terms change')
+    if (statuses.includes('unavailable')) notes.push('Source inaccessible')
+    if (/^\d{4}-\d{2}-\d{2}$/.test(offer.ends)) {
+      const days = (Date.parse(offer.ends) - Date.parse(checked)) / 86400000
+      if (days <= 14) notes.push(days < 0 ? 'Listed deadline passed' : 'Listed deadline within 14 days')
+    }
+    if (notes.length) flags[id] = notes.join(' · ')
   }
-  feedStatus = 'Read'
-} catch {
-  // Do not present stale leads when the feed fails.
-}
 
-await writeFile('watch.json', JSON.stringify({ checked, flags, leads, feedStatus, baseline }, null, 2) + '\n')
-console.log('Checked %d sources, flagged %d offers, found %d unverified leads.', urls.length, Object.keys(flags).length, leads.length)
+  const {scans,attribution}=research
+  const leads=markExisting(research.leads,offers)
+  const feedStatus = scans.every(s=>s.status==='Unavailable')?'Unavailable':
+    scans.some(s=>s.status==='Unavailable')?'Partial':'Read'
+  if(feedStatus==='Unavailable'||!leads.length)throw Error('No discovery results. Retaining last successful scan.')
+  await writeFile('watch.json', JSON.stringify({ checked, flags, leads, feedStatus, scans, attribution, baseline }, null, 2) + '\n')
+  console.log('Checked %d sources, flagged %d offers, found %d distinct leads (%d URL matches already tracked).',urls.length,Object.keys(flags).length,leads.length,leads.filter(l=>l.listed).length)
+}
