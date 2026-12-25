@@ -49,16 +49,24 @@ async function backup(){
  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
 }
 function restore(){
- const file=document.createElement('input');file.type='file'
- file.onchange=async()=>{
-  if(!file.files.length)return
+ sheet('Restore backup','<label class="filepick">Select your private .bonus file<input type="file" name="restoreFile"></label><p>Review the balances before making changes. The file stays on this device.</p>')
+ const input=form.elements.restoreFile
+ input.onchange=async()=>{
+  const file=input.files[0]
+  if(!file)return
   try{
-   if(file.files[0].size>2000000)throw Error()
-   const saved=await decodeRecord(await file.files[0].text())
-   sheet('Restore backup?', '<p>'+Object.keys(saved.items).length+' account records · '+saved.log.length+' deposits.</p><p>This replaces the records on this device. The offer list stays current.</p>',()=>change(s=>{for(const k of Object.keys(s))delete s[k];Object.assign(s,saved)}),'Restore')
-  }catch{toast('Choose a valid backup for this dashboard.')}
+   if(file.size>2000000)throw Error()
+   const saved=await decodeRecord(await file.text())
+   if(!input.isConnected||!modal.open)return
+   const current=Object.keys(state.items).length||state.log.length||Object.keys(books().anchors).length||books().moves.length||Object.keys(books().other).length||state.avg||Object.keys(state.additions||{}).length
+   const snaps=Object.entries(saved.books.anchors)
+   const labels={...catalog,...saved.enrolled,...saved.additions}
+   const pending=saved.books.moves.filter(m=>m.pending)
+   const details=snaps.map(([id,a])=>'<p>'+esc(labels[id]?.bank||saved.books.other[id]||'Account')+' · '+fmt(a.date)+' · <b>'+cash(a.amount)+'</b></p>').join('')
+   const warning=current?'<p class="caution">This replaces the records on this device. Save a backup first if you have newer entries.</p>':'<p>Your current offer list stays up to date.</p>'
+   sheet('Review backup','<p>'+Object.keys(saved.items).length+' account records · '+saved.log.length+' deposits</p>'+(details?'<h3>Balance snapshots</h3>'+details:'')+(pending.length?'<p>'+cash(sum(pending.map(m=>m.amount)))+' in pending transfers</p>':'')+warning,()=>change(s=>{for(const k of Object.keys(s))delete s[k];Object.assign(s,saved)}),current?'Replace device records':'Load records')
+  }catch{input.value='';toast('Choose a valid backup for this dashboard.')}
  }
- file.click()
 }
 async function lockNow(){
  document.body.replaceChildren()

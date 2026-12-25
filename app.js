@@ -128,7 +128,7 @@ function account(id){
  const added=!!state.additions?.[id],fit=available?assessment(id,idx):null
  $('#details').innerHTML=(fit?'<div class="fitlabel">'+fitNames[fit.rank]+(added?'':' · '+esc(fit.rule))+'</div><p>'+esc(fit.reason)+'</p>':'')+'<h3>'+money(t.bonus)+' bonus</h3>'+netNote(t)+(added?importedInfo(o,t):'')+(added?'':id==='hunt'&&status==='waiting'?'<b>Deposits met · Awaiting payout</b><p>Keep open for 90 days and through payment. Add the opening date for a payout estimate.</p>':t.deposit?'<b>'+money(t.deposit)+' in deposits'+(t.days?' · '+t.days+' days':'')+'</b>':'')+(idx===selected&&old==='open'&&usesPayroll(t)?progress(id):'')+(added?(t.requirements.length?'<details><summary>Imported terms</summary><p>'+esc(t.requirements.join('\n'))+'</p></details>':''):(id==='hunt'&&status==='waiting'?[]:[t.requirements].flat()).map(r=>'<p>'+esc(r)+'</p>').join(''))+
 
- termsPreview(id,idx,status)+(id==='chase'&&available?'<p class="caution">Approval and screening are unconfirmed. Verify the $400 offer before applying.</p>':'')+(o.code?'<p>Code · '+esc(o.code)+'</p>':'')
+ termsPreview(id,idx,status)+(o.alternative&&validOriginLink(o.alternative)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(o.alternative)+'">'+esc(o.alternativeLabel)+' '+icon('external',16)+'</a>':'')+(id==='chase'&&available?'<p class="caution">Approval and screening are unconfirmed. Verify the $400 offer before applying.</p>':'')+(o.code?'<p>Code · '+esc(o.code)+'</p>':'')
  }
  form.onchange=e=>{if(e.target.name==='tier'&&old==='open')form.elements.met.value='';if(e.target.name==='tier')form.elements.reward.value=old==='paid'&&form.elements.status.value==='paid'?prize(id):tier(id,+e.target.value).bonus;update()};update()
 }

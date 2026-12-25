@@ -997,22 +997,67 @@
       {
         "bonus": 100,
         "requirements": [
-          "Join with NEWPARTNER and open Basic Checking. Within 60 days make 20 debit or credit Mastercard transactions in any combination, or receive $300 total in direct deposits.",
-          "New members 18+ only. No stacking. Keep open in good standing through payout on the Monday following day 60."
+            "Open Basic Checking as a new member age 18+. Enter NEWPARTNER when joining, or use a member’s phone number through the referral offer. Choose one $100 offer.",
+            "Complete 20 Mastercard debit or credit transactions in any combination within 60 days. The alternative is $300 in total direct deposits.",
+            "Keep the account open and in good standing through payment on the Monday following day 60."
         ],
         "deposit": 0,
+          "depositKind": "none",
+          "transactions": 20,
+          "summary": "20 Mastercard transactions within 60 days",
         "days": 60
       }
     ],
     "source": "https://www.communitychoicecu.com/new-member-offer/",
     "ends": null,
     "feeNote": "Keep the $5 membership share. Basic Checking has no monthly fee. Use e-statements to avoid $3 paper statements. Allow $5 to close membership.",
-    "code": "NEWPARTNER",
+    "alternative": "https://www.communitychoicecu.com/member-referral-2/",
+    "alternativeLabel": "Member referral terms",
+    "payoutNote": "Expect a single $100 payment on the Monday after day 60. Both routes require good standing.",
     "feeSource": "https://www.communitychoicecu.com/bank/checking/",
     "feeMonthly": 0,
     "share": 5,
     "verified": "2026-12-25",
     "waitDays": 60
+  },
+  "fourfrontref": {
+    "bank": "4Front Credit Union",
+    "product": "Straight4ward Rewards · Member referral",
+    "source": "https://www.4frontcu.com/resources/member-benefits/refer-a-friend",
+    "alternative": "https://www.4frontcu.com/docs/default-source/default-document-library/form_4front_referral_program_final.pdf",
+    "alternativeLabel": "Referral form",
+    "feeSource": "https://www.4frontcu.com/personal/personal-rates/",
+    "feeGuide": "https://www.4frontcu.com/docs/default-source/default-document-library/membership-account-agreement-consumer.pdf",
+    "checked": "2026-12-25",
+    "ends": null,
+    "condition": "Bring a member’s referral form to a branch. No payroll required. Plan for 45 regular purchases over three months.",
+    "share": 1,
+    "feeMonthly": 0,
+    "feeNote": "Keep a separate $1 Prime Share. Inactive checking costs $5 per month after six months of nonuse. Bill Pay inactivity costs $5 per month after two months of nonuse.",
+    "enroll": "Confirm the referral is active and ask whether a partial opening month counts. The calendar checks the opening month first. No published end date.",
+    "eligibility": [
+      "No current account or account held in the preceding three months. Employees are excluded. Confirm membership and screening before applying."
+    ],
+    "payoutNote": "Look for $100 in Prime Share savings on the first business day of month four. Verify all three cycles first.",
+    "closeNote": "Stay open, active and in good standing through payout. No further bonus hold or early closing fee identified. Confirm before closing.",
+    "tiers": [
+      {
+        "bonus": 100,
+        "deposit": 0,
+        "depositKind": "none",
+        "hold": 0,
+        "transfer": 500,
+        "transactions": 15,
+        "cycles": 3,
+        "summary": "$500 in deposits + 15 purchases each month × 3",
+        "requirements": [
+          "Bring the referral form and $1 membership share to the branch. Confirm eligible transfers and whether a partial month counts. Calendar estimates start in the opening month.",
+          "For three consecutive months starting immediately, deposit at least $500 each month, log in each month and keep eStatements and eNotifications enabled. No payroll or $500 balance hold is listed.",
+          "Each month, make 15 debit purchases that settle by 7 p.m. Eastern on the last calendar day. ATM and pending transactions do not count.",
+          "Keep the account open and in good standing. Check Prime Share savings for $100 on the first business day of month four."
+        ]
+      }
+    ]
   },
   "cap": {
     "bank": "CapEd",

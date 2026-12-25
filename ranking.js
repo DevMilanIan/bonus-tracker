@@ -40,7 +40,7 @@ function assessment(id,index=rec(id).tier||0){
   reason=seen?'Prior activity at this bank. Verify returning customer rules.':outOfReach?'Check the deposit amount and time window.':risky?'Check missing terms before opening.':(cost&&busy?'Payroll already committed. ':'')+(r.fees?money(r.fees)+' possible fees. ':'')+'Confirm eligibility.'
  }else if(id==='community'){
   rank=0;weight=1000;rule='20 debit purchases in 60 days'
-  reason='Local option. Check screening, then use NEWPARTNER for Basic Checking.'
+  reason='Use NEWPARTNER or a member referral for Basic Checking. Check screening first.'
  }else if(id==='gw'){
   rank=0;weight=850;rule='6 debit purchases, 5 courses and e-statements'
   reason='Verify Michigan access and screening before paying $8 in dues.'

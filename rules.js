@@ -80,6 +80,13 @@ function timeline(id,put){
  if(!['waiting','deferred','open','paid'].includes(status))return
  const add=(d,what,bank=false)=>{if(d)put(d,o.bank,what,(bank?'bank:':'account:')+id)}
  if(a.date){
+  if(t.cycles&&status!=='paid'){
+   for(let m=0;m<t.cycles;m++){
+    const end=monthEnd(a.date,m)
+    if(end>=today&&status==='open')add(end,'Month '+(m+1)+' of '+t.cycles+' · '+money(t.transfer)+' in deposits and '+t.transactions+' purchases settled by 7 p.m. ET')
+   }
+   add(plus(monthEnd(a.date,t.cycles-1),1),'Check reward on the first business day · Confirm qualifying months')
+  }
   if(id==='sofifriend'&&plus(a.date,21)>=today)add(plus(a.date,21),'Check Plus renewal · Cancel before the next bill')
   if(t.depositKind==='count'&&s.wait&&status!=='paid')add(plus(a.date,s.wait),'Review reward window and redemption')
   if(t.holdDays&&(status!=='paid'||plus(a.date,s.holdEnd)>=today)){

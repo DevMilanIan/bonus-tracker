@@ -10,6 +10,7 @@ function offerIssue(o){
  const date=x=>typeof x==='string'&&/^20\d\d-\d\d-\d\d$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x
  if(!record(o)||!str(o.bank,80)||!str(o.product,110))return 'Include a bank and product name.'
  if(!validOriginLink(o.source)||o.feeSource!=null&&!validOriginLink(o.feeSource))return 'Use an HTTPS link to the official terms.'
+ if(o.alternative!=null&&(!validOriginLink(o.alternative)||!str(o.alternativeLabel,70)))return 'Check the alternative offer link and label.'
  if(o.ends!=null&&!date(o.ends))return 'Use a valid end date, YYYY-MM-DD.'
  if(!['feeMonthly','cushion','share','initialReserve'].every(k=>o[k]==null||amount(o[k])))return 'Check fee and balance amounts.'
  if(!['payoutDays','payAt','retainDays','waitDays','feeFreeMonths','reviewDay','holdStart','monthEnd'].every(k=>o[k]==null||days(o[k])))return 'Check the payout or retention period.'
@@ -22,6 +23,7 @@ function offerIssue(o){
   if(!['deposit','hold','transfer','spend'].every(k=>t[k]==null||amount(t[k]))||!['days','depositCount','transactions','holdDays','holdStart','payoutDays','payAt','waitDays','retainDays'].every(k=>t[k]==null||days(t[k])))return 'Check tier amounts and time limits.'
   if(!['total','single','each','count','none','review'].includes(t.depositKind)||!!t.deposit!==['total','single','each'].includes(t.depositKind)||t.depositKind==='count'&&!t.depositCount)return 'Check the deposit type and total.'
   if(t.requiredCost!=null&&(!amount(t.requiredCost)||t.bonus-t.requiredCost<50))return 'Check the reward after required costs.'
+  if(t.cycles!=null&&(!Number.isInteger(t.cycles)||t.cycles<1||t.cycles>12||!t.transactions||!t.transfer))return 'Check monthly funding and activity.'
   if(t.deposit&&(!t.depositCount||t.depositKind==='single'&&t.depositCount!==1||t.depositKind==='each'&&Math.round(100*t.deposit)%t.depositCount!==0))return 'Check the number and size of deposits.'
   if(t.payAt!=null&&t.payoutDays!=null)return 'Choose one payout timing rule per tier.'
   if(t.holdDays&&!t.hold)return 'Add the balance required for this hold.'
