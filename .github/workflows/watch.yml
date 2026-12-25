@@ -1,7 +1,12 @@
 name: Weekly source watch
 on:
   schedule:
-    - cron: '17 9 * * 5' # Friday at 04:17 EST / 05:17 EDT
+    - cron: '17 9 * * 3' # Wednesday at 04:17 EST / 05:17 EDT
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/watch.yml'
+      - 'watch.mjs'
   workflow_dispatch:
 
 permissions:
