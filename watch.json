@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "flags": {
     "corner": "Listed deadline within 14 days",
     "fourleaf": "Listed deadline within 14 days",
     "psecu": "Listed deadline within 14 days",
     "old": "Listed deadline within 14 days",
     "pnc": "Listed deadline within 14 days",
-    "key": "Listed deadline passed",
+    "key": "Possible terms change · Listed deadline passed",
     "citizens": "Listed deadline within 14 days",
     "gw": "Listed deadline within 14 days",
     "cap": "Listed deadline within 14 days",
-    "fifththird": "Listed deadline within 14 days"
+    "fifththird": "Possible terms change · Listed deadline within 14 days"
   },
   "leads": [
     {
