@@ -60,12 +60,18 @@ function restore(){
  }
  file.click()
 }
-function lockNow(){document.body.replaceChildren();location.reload()}
+async function lockNow(){
+ document.body.replaceChildren()
+ try{localStorage.removeItem(rememberId)}catch{}
+ try{await savedKey('forget')}catch{}
+ location.reload()
+}
+window.addEventListener('storage',e=>{if(e.key===rememberId&&!e.newValue)location.reload()})
 let hiddenAt
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden){hiddenAt=Date.now();return}
- if(Date.now()-hiddenAt>300000)return lockNow()
+ if(Date.now()-hiddenAt>300000&&!remembered)return location.reload()
  if(state&&!busy&&!modal.open)loadState()
 })
-window.addEventListener('pageshow',e=>{if(e.persisted)lockNow()})
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
 
