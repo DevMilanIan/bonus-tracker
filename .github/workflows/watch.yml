@@ -1,0 +1,32 @@
+name: Weekly source watch
+on:
+  schedule:
+    - cron: '17 9 * * 5' # Friday at 04:17 EST / 05:17 EDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-source-watch
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node watch.mjs
+      - name: Commit monitoring data if changed
+        run: |
+          git add -- watch.json
+          if git diff --cached --quiet -- watch.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update weekly source checks' -- watch.json
+          git push

@@ -1,0 +1,71 @@
+const recordKey='my-bonuses:'+location.pathname.replace(/index\.html$/,'')+':v1'
+const blank=()=>({v:2,items:{},avg:0,route:'',log:[],books:{other:{},moves:[],seq:0,anchors:{}}})
+async function decodeRecord(raw){
+ const value=JSON.parse(await openBox(deviceKey,JSON.parse(raw)))
+ if(!accountStateValid(value)||!value.books||!Object.entries(value.items).every(([id,item])=>Object.hasOwn({...catalog,...value.additions},id)&&Object.hasOwn(statusNames,item.status)&&({...catalog,...value.enrolled,...value.additions})[id].tiers[item.tier||0]))throw Error()
+ return value
+}
+async function loadState(){
+ try{
+  const raw=localStorage.getItem(recordKey)
+  const value=raw?await decodeRecord(raw):blank()
+  if(busy)return
+  state=value;version=raw;today=day(new Date);render()
+ }catch{
+  main.innerHTML=heading('Couldn’t load your records')+'<p>Allow browser storage and reopen the app. No data was replaced.</p>'+btn('retry','Retry')
+ }
+}
+async function change(update){
+ if(busy)return
+ busy=true
+ try{
+  const next=structuredClone(state);update(next)
+  if(!accountStateValid(next))throw Error()
+  next.enrolled??={}
+  for(const [id,item] of Object.entries(next.items)){
+   if(!Object.hasOwn(catalog,id))continue
+   if(['open','waiting','deferred','paid','applied','declined'].includes(item.status))next.enrolled[id]??=catalog[id]
+   else delete next.enrolled[id]
+  }
+  const raw=await sealBox(deviceKey,next)
+  const save=()=>{
+   if(localStorage.getItem(recordKey)!==version)return false
+   localStorage.setItem(recordKey,raw);return true
+  }
+  if(!(navigator.locks?await navigator.locks.request(recordKey,save):save())){
+   modal.close();busy=false;await loadState();toast('Another tab made changes. Review and retry.');return
+  }
+  version=raw;state=next;modal.close();render();toast('Saved on this device')
+ }catch{toast('Couldn’t save. Check storage and try again.')}
+ finally{busy=false}
+}
+function devicePanel(){
+ return heading('On this device',btn('lock','Lock','link'))+box('<p class="muted">Browser data can be cleared. Save a private backup before switching devices.</p><div class="actions">'+btn('restore','Restore backup')+btn('backup','Save backup')+'</div>')
+}
+async function backup(){
+ const a=document.createElement('a')
+ a.download='My-Bonuses-'+today+'.bonus'
+ a.href=URL.createObjectURL(new Blob([await sealBox(deviceKey,state)],{type:'application/octet-stream'}))
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+}
+function restore(){
+ const file=document.createElement('input');file.type='file'
+ file.onchange=async()=>{
+  if(!file.files.length)return
+  try{
+   if(file.files[0].size>2000000)throw Error()
+   const saved=await decodeRecord(await file.files[0].text())
+   sheet('Restore backup?', '<p>'+Object.keys(saved.items).length+' account records · '+saved.log.length+' deposits.</p><p>This replaces the records on this device. The offer list stays current.</p>',()=>change(s=>{for(const k of Object.keys(s))delete s[k];Object.assign(s,saved)}),'Restore')
+  }catch{toast('Choose a valid backup for this dashboard.')}
+ }
+ file.click()
+}
+function lockNow(){document.body.replaceChildren();location.reload()}
+let hiddenAt
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){hiddenAt=Date.now();return}
+ if(Date.now()-hiddenAt>300000)return lockNow()
+ if(state&&!busy&&!modal.open)loadState()
+})
+window.addEventListener('pageshow',e=>{if(e.persisted)lockNow()})
+

@@ -1,0 +1,1072 @@
+{
+  "corner": {
+    "id": "cornerstone-75",
+    "provider": "cornerstone-community-financial",
+    "bank": "Cornerstone",
+    "product": "Classic Checking",
+    "kind": "checking",
+    "states": [
+      "MI",
+      "OH"
+    ],
+    "countiesByState": {
+      "OH": [
+        "Fulton",
+        "Henry",
+        "Lucas",
+        "Ottawa",
+        "Sandusky",
+        "Wood"
+      ]
+    },
+    "membershipShare": true,
+    "regionNote": "Live, work, worship, regularly do business or attend school anywhere in Michigan or in Fulton, Henry, Lucas, Ottawa, Sandusky or Wood County in Ohio. Immediate family of current members also qualifies.",
+    "ends": "2026-12-31",
+    "verified": "2026-12-15",
+    "source": "https://www.ccfinancial.com/75-years-of-cornerstone",
+    "feeSource": "https://www.ccfinancial.com/assets/files/kJFoOWyF/Cornerstone%20Service%20Charges%202026.pdf",
+    "code": null,
+    "enroll": "Open Regular Savings first if joining, then open Classic, Rewards or GenGrow Rewards Checking in 2026.",
+    "eligibility": [
+      "New personal checking accounts only. One bonus per Social Security number.",
+      "Keep $1 in Regular Savings throughout membership."
+    ],
+    "lookbackMonths": -1,
+    "feeMonthly": 5,
+    "feeFreeMonths": 0,
+    "feeNote": "Classic has no opening minimum or monthly checking fee. Keep a combined average daily balance of at least $250 to avoid the $5 monthly membership fee. Choose eStatements to avoid a $3 monthly paper fee above $250.",
+    "closeDays": 90,
+    "closeNote": "Keep checking open for at least 90 days and through payment. The fee schedule lists a $10 account closing fee with no time limit stated.",
+    "payoutDays": null,
+    "payoutNote": "Cornerstone credits checking after the account has been open 90 days. No latest payment date is stated.",
+    "tiers": [
+      {
+        "id": "75",
+        "bonus": 75,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "transfer": 250,
+        "transferCount": 1,
+        "days": 90,
+        "hold": 1,
+        "holdDays": null,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive at least $250 in electronic deposits within 90 days. Payroll, pensions, tax refunds and investment deposits count. Debit card deposits do not."
+        ]
+      }
+    ],
+    "retainDays": 90,
+    "share": 1
+  },
+  "sofi": {
+    "id": "sofi-direct-400",
+    "provider": "sofi",
+    "bank": "SoFi",
+    "product": "Checking and Savings",
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "regionNote": "All 50 states, Washington, DC and eligible U.S. military addresses.",
+    "ends": "2027-12-31",
+    "verified": "2026-12-15",
+    "code": null,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "feeNote": "No monthly maintenance fee or minimum balance.",
+    "closeDays": null,
+    "payoutDays": null,
+    "source": "https://www.sofi.com/banking/checking-account/",
+    "feeSource": "https://www.sofi.com/banking/checking-account/",
+    "enroll": "Set up your first SoFi direct deposit into checking or savings.",
+    "eligibility": [
+      "New and existing members age 18 or older who have never set up SoFi direct deposit qualify.",
+      "One bonus per member. Only the primary holder qualifies on a joint account."
+    ],
+    "lookbackMonths": -1,
+    "closeNote": "Keep SoFi Checking open and in good standing until payment.",
+    "payoutNote": "SoFi pays checking within 7 business days after you meet the requirements and the deposit window ends.",
+    "tiers": [
+      {
+        "id": "50",
+        "bonus": 50,
+        "deposit": 1000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 25,
+        "hold": 0,
+        "holdDays": 0,
+        "transactions": 0,
+        "spend": 0,
+        "requirements": [
+          "Receive your first qualifying deposit of at least $1 by December 31, 2027, at 11:59 p.m. ET. That deposit starts the 25-calendar-day window.",
+          "Qualifying deposits totaling $1,000 to $4,999.99 earn $50. At $5,000 or more, you earn $400 instead.",
+          "Use recurring ACH payroll, pension or government benefits. Personal transfers, checks, merchant payments and tax refunds do not count."
+        ]
+      },
+      {
+        "id": "400",
+        "bonus": 400,
+        "deposit": 5000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 25,
+        "hold": 0,
+        "holdDays": 0,
+        "transactions": 0,
+        "spend": 0,
+        "requirements": [
+          "Receive your first qualifying deposit of at least $1 by December 31, 2027, at 11:59 p.m. ET. That deposit starts the 25-calendar-day window to reach $5,000.",
+          "Use recurring ACH payroll, pension or government benefits. Personal transfers, checks, merchant payments and tax refunds do not count."
+        ]
+      }
+    ],
+    "fromFirst": true
+  },
+  "fourleaf": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "ends": "2026-12-31",
+    "verified": "2026-12-15",
+    "code": null,
+    "lookbackMonths": -1,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "closeDays": null,
+    "payoutDays": 60,
+    "id": "fourleaf-checking",
+    "provider": "fourleaf",
+    "bank": "FourLeaf",
+    "product": "Free Checking",
+    "regionNote": "Nationwide membership with a $5 savings share.",
+    "source": "https://www.fourleaffcu.com/free-checking-account/",
+    "feeSource": "https://www.fourleaffcu.com/smart-checking/",
+    "enroll": "Open Free Checking by December 31. Smart and Student Checking also qualify.",
+    "eligibility": [
+      "Free and Smart Checking require age 21+. Student Checking covers ages 13-20 with a parent or guardian for minors.",
+      "No current primary FourLeaf checking account or previous FourLeaf or Bethpage checking opening bonus. One offer per person."
+    ],
+    "feeNote": "Free Checking has no monthly fee. Open with $5 online or $0 in a branch, plus $5 in savings for new members.",
+    "closeNote": "Keep checking open and in good standing through each payment.",
+    "payoutNote": "Each installment posts to checking within 60 days of the deposit that earns it.",
+    "tiers": [
+      {
+        "id": "350",
+        "bonus": 350,
+        "deposit": 500,
+        "depositKind": "single",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 5,
+        "holdDays": null,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive a recurring electronic paycheck, pension or government benefit of $500 or more in checking within 90 days. Transfers and person-to-person payments do not qualify."
+        ],
+        "opening": 5
+      },
+      {
+        "id": "450",
+        "bonus": 450,
+        "deposit": 6500,
+        "depositKind": "each",
+        "depositCount": 13,
+        "days": 90,
+        "hold": 5,
+        "holdDays": null,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive a recurring electronic paycheck, pension or government benefit of $500 or more in checking within 90 days. Transfers and person-to-person payments do not qualify.",
+          "Continue with at least one $500 qualifying deposit in each of the next 12 calendar months after the first deposit month. A missed month ends eligibility for future bonuses.",
+          "Earn $350 initially and $100 after 12 more months."
+        ],
+        "opening": 5,
+        "monthly": true
+      },
+      {
+        "id": "550",
+        "bonus": 550,
+        "deposit": 12500,
+        "depositKind": "each",
+        "depositCount": 25,
+        "days": 90,
+        "hold": 5,
+        "holdDays": null,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive a recurring electronic paycheck, pension or government benefit of $500 or more in checking within 90 days. Transfers and person-to-person payments do not qualify.",
+          "Continue with at least one $500 qualifying deposit in each of the next 24 calendar months after the first deposit month. A missed month ends eligibility for future bonuses.",
+          "Earn $350 initially, $100 after 12 more months and $100 after 24 months."
+        ],
+        "opening": 5,
+        "monthly": true
+      }
+    ],
+    "share": 5
+  },
+  "psecu": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "ends": "2026-12-31",
+    "verified": "2026-12-15",
+    "code": "2026PROMO",
+    "lookbackMonths": -1,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "closeDays": null,
+    "payoutDays": null,
+    "id": "psecu-new-member",
+    "provider": "psecu",
+    "bank": "PSECU",
+    "product": "New Member Checking and Savings",
+    "regionNote": "Applicants nationwide can join the Pennsylvania Recreation & Park Society as a Friend through PSECU. PSECU covers the dues.",
+    "source": "https://go.psecu.com/promo",
+    "feeSource": "https://www.psecu.com/banking/checking-accounts",
+    "enroll": "Start a direct PSECU membership application by December 31 using 2026PROMO.",
+    "eligibility": [
+      "U.S. residents age 18+ who are citizens or permanent residents. Apply in your own name, not through a third party.",
+      "No current members, account closures in the past 12 months or previous new member bonuses. One bonus per taxpayer ID."
+    ],
+    "feeNote": "No checking maintenance fee. PSECU funds the required $5 Regular savings share.",
+    "closeNote": "Keep membership in good standing and maintain the $5 savings share through payment.",
+    "payoutNote": "PSECU reviews eligibility after day 100 and pays Regular savings by day 145 of membership. Additional verification can extend processing.",
+    "tiers": [
+      {
+        "id": "300",
+        "bonus": 300,
+        "deposit": 1000,
+        "depositKind": "each",
+        "depositCount": 2,
+        "days": 100,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Open checking and savings and receive two recurring direct deposits of at least $500 each in either account within 100 days of joining.",
+          "Employer pay, Social Security and pension payments qualify. Bank and person-to-person transfers do not."
+        ]
+      }
+    ],
+    "payAt": 145,
+    "share": 5
+  },
+  "affinity": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "ends": null,
+    "verified": "2026-12-15",
+    "code": null,
+    "lookbackMonths": -1,
+    "feeMonthly": 2,
+    "feeFreeMonths": 0,
+    "closeDays": null,
+    "payoutDays": null,
+    "id": "affinity-welcome",
+    "provider": "affinity-fcu",
+    "bank": "Affinity Federal",
+    "product": "Personal Checking Welcome Offer",
+    "regionNote": "Nationwide membership through participating organizations or a one-time $5 Affinity Foundation donation.",
+    "source": "https://www.affinityfcu.com/branch-welcome",
+    "feeSource": "https://www.affinityfcu.com/personal-banking/banking/checking/cash-back-debit",
+    "enroll": "Confirm that the branch offer is still available online in Michigan before opening. ChexSystems review is confirmed.",
+    "eligibility": [
+      "Membership required. No current Affinity checking account. Each bonus is limited to once per member.",
+      "Employees of Affinity, its subsidiaries, affiliates and promotional agencies are excluded."
+    ],
+    "feeNote": "Enroll in electronic statements within 45 days to avoid $2 per month. Keep the $5 membership share separate.",
+    "closeNote": "Keep checking open and in good standing through payment.",
+    "payoutNote": "Checking receives $100 by the last business day of the month after opening and another $250 by the last business day of the month after qualifying.",
+    "tiers": [
+      {
+        "id": "100",
+        "bonus": 100,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 0,
+        "hold": 5,
+        "holdDays": null,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Open personal checking. No direct deposit is required."
+        ],
+        "opening": 5
+      },
+      {
+        "id": "350",
+        "bonus": 350,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 60,
+        "hold": 500,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Open personal checking for $100. Receive $500 in direct or ACH deposits in one calendar month within the first 60 days for another $250.",
+          "An ACH transfer from your own external account or a person-to-person payment qualifies. Affinity may request proof.",
+          "Both the calendar month and 60-day limit apply. No payroll needed."
+        ],
+        "opening": 10
+      }
+    ],
+    "waived": true,
+    "share": 5
+  },
+  "hunt": {
+    "id": "huntington-perks",
+    "provider": "huntington",
+    "bank": "Huntington",
+    "product": "Perks Checking",
+    "kind": "checking",
+    "states": [
+      "AL",
+      "AR",
+      "CO",
+      "FL",
+      "GA",
+      "IL",
+      "IN",
+      "KY",
+      "LA",
+      "MI",
+      "MN",
+      "MS",
+      "MO",
+      "NC",
+      "OH",
+      "PA",
+      "SC",
+      "TN",
+      "TX",
+      "WV",
+      "WI"
+    ],
+    "regionNote": "",
+    "ends": "2027-01-15",
+    "verified": "2026-12-24",
+    "source": "https://www.huntington.com/checking-account-promotions-bonuses-offers",
+    "feeSource": "https://www.huntington.com/-/media/pdf/RR5INTCHKRPAC",
+    "code": null,
+    "feeMonthly": 10,
+    "feeFreeMonths": 0,
+    "feeNote": "$10 per statement unless $1,000 in eligible deposits or $5,000 in qualifying relationship balances. Own Huntington transfers excluded.",
+    "payoutDays": 14,
+    "enroll": "Choose Apply Online or Open at a Branch on the offer page to claim the code at opening.",
+    "eligibility": [
+      "No existing Huntington personal checking relationship, including as a fiduciary, or checking account closed in the past 12 months.",
+      "Huntington may limit incentives across all deposit accounts to one per rolling 24 months. Choose only one checking offer."
+    ],
+    "lookbackMonths": 24,
+    "closeDays": 104,
+    "closeNote": "Keep the account open for 90 days and through payment, which can take another 14 days.",
+    "payoutNote": "Keep open in good standing for 90 days and through payout. Allow 14 days after all conditions are met.",
+    "tiers": [
+      {
+        "id": "400",
+        "bonus": 400,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Set up recurring ACH payroll, pension or government payments and receive at least $500 in total within 90 days.",
+          "Real-time payments, peer transfers and Huntington account transfers do not count."
+        ]
+      }
+    ],
+    "feeGuide": "https://www.huntington.com/-/media/pdf/RRCONSUMERDEPACCTAGREE.pdf?rev=34596946d70e41e6a15e8ec769246a79#page=8",
+    "waitDays": 90
+  },
+  "old": {
+    "id": "old-national-everyday",
+    "provider": "old-national",
+    "bank": "Old National Bank",
+    "product": "ONB Everyday Checking",
+    "kind": "checking",
+    "states": [
+      "IA",
+      "IL",
+      "IN",
+      "KY",
+      "MI",
+      "MN",
+      "ND",
+      "TN",
+      "WI"
+    ],
+    "regionNote": "Listed states qualify online. Applications are also available at Old National branches.",
+    "ends": "2026-12-31",
+    "verified": "2026-12-15",
+    "source": "https://www.oldnational.com/personal/checking/checking-offer",
+    "feeSource": "https://www.oldnational.com/personal/checking/checking-offer",
+    "code": null,
+    "feeMonthly": 6.95,
+    "feeFreeMonths": 0,
+    "feeNote": "Waive with $500 in monthly direct deposits, a $500 daily balance, $1,500 combined daily deposit balances, 15 posted debit transactions per cycle or active military service. Choose eStatements to avoid $3 for paper.",
+    "payoutDays": null,
+    "enroll": "Open ONB Everyday through the offer page or at a branch with at least $50.",
+    "eligibility": [
+      "No current personal checking account, including as joint signer, or account closed in the past 36 months.",
+      "No personal checking bonus in the past 36 months. Employees are excluded. One bonus per taxpayer across Everyday and Preferred, with no stacking."
+    ],
+    "lookbackMonths": 36,
+    "closeDays": 140,
+    "closeNote": "Keep the account open, unrestricted and above $0 through processing and payment.",
+    "payoutNote": "Old National credits the account between days 121 and 140 after opening.",
+    "tiers": [
+      {
+        "id": "300",
+        "bonus": 300,
+        "deposit": 3500,
+        "depositKind": "total",
+        "depositCount": 3,
+        "days": null,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive at least three recurring ACH payments from an employer or government agency by the end of the third calendar month after the opening month.",
+          "Payroll, pension and government benefits count. Transfers, wires, checks and peer payments do not."
+        ],
+        "opening": 50
+      },
+      {
+        "id": "600",
+        "bonus": 600,
+        "deposit": 12000,
+        "depositKind": "total",
+        "depositCount": 3,
+        "days": null,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive at least three recurring ACH payments from an employer or government agency by the end of the third calendar month after the opening month.",
+          "Payroll, pension and government benefits count. Transfers, wires, checks and peer payments do not."
+        ],
+        "opening": 50
+      }
+    ],
+    "monthEnd": 3,
+    "positive": true,
+    "payAt": 140
+  },
+  "assoc": {
+    "id": "associated-access",
+    "provider": "associated-bank",
+    "bank": "Associated Bank",
+    "product": "Access Checking",
+    "kind": "checking",
+    "states": [
+      "IA",
+      "IL",
+      "IN",
+      "KS",
+      "MI",
+      "MN",
+      "MO",
+      "NE",
+      "OH",
+      "WI"
+    ],
+    "regionNote": "Online offer states shown. Nebraska appears on the promotion page but is missing from the general disclosures. Confirm eligibility before opening there.",
+    "ends": "2027-01-31",
+    "verified": "2026-12-15",
+    "source": "https://www.associatedbank.com/checking-account-bonus-offer-promotion",
+    "feeSource": "https://www.associatedbank.com/deposit-account-disclosures-and-agreement",
+    "code": null,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "feeNote": "Access Checking has no monthly maintenance fee. Enroll in eStatements within 60 days to avoid a $4 monthly paper statement fee.",
+    "payoutDays": null,
+    "enroll": "Apply through the promotion page or request an emailed branch code. Open and fund with $25 by the deadline.",
+    "eligibility": [
+      "Primary owner must be 18 or older with a valid email. Bank employees are excluded.",
+      "Check both history limits. The bank excludes customers with a personal checking bonus in the past 24 months and a checking account in the past 12 months.",
+      "One offer per customer. Cannot combine with other offers."
+    ],
+    "lookbackMonths": 24,
+    "closeDays": 365,
+    "closeNote": "Keep the account open through payment and at least 12 months from opening to avoid losing the bonus.",
+    "payoutNote": "Associated Bank calculates the tier on day 90 or the preceding business day and pays by day 120 from opening.",
+    "tiers": [
+      {
+        "id": "300",
+        "bonus": 300,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 1000,
+        "holdDays": 60,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive recurring employer or government direct deposits totaling $500 by day 90. Transfers and peer payments do not count.",
+          "Average the required balance across eligible personal deposits on days 31 through 90. Checking, savings, money market, IRA and CD accounts must share the same primary owner."
+        ],
+        "opening": 25,
+        "holdByDays": 31
+      },
+      {
+        "id": "400",
+        "bonus": 400,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 5000,
+        "holdDays": 60,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive recurring employer or government direct deposits totaling $500 by day 90. Transfers and peer payments do not count.",
+          "Average the required balance across eligible personal deposits on days 31 through 90. Checking, savings, money market, IRA and CD accounts must share the same primary owner."
+        ],
+        "opening": 25,
+        "holdByDays": 31
+      },
+      {
+        "id": "600",
+        "bonus": 600,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 10000,
+        "holdDays": 60,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive recurring employer or government direct deposits totaling $500 by day 90. Transfers and peer payments do not count.",
+          "Average the required balance across eligible personal deposits on days 31 through 90. Checking, savings, money market, IRA and CD accounts must share the same primary owner."
+        ],
+        "opening": 25,
+        "holdByDays": 31
+      }
+    ],
+    "payAt": 120,
+    "retainDays": 365,
+    "holdStart": 31
+  },
+  "chase": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "regionNote": "",
+    "verified": "2026-12-15",
+    "code": null,
+    "feeFreeMonths": 2,
+    "closeNote": "Keep the account open and unrestricted until the bonus posts.",
+    "provider": "chase",
+    "bank": "Chase",
+    "feeSource": "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf#page=3",
+    "enroll": "Check the $400 coupon before applying. No guaranteed approval. Enter the coupon enrollment date as the opening date below.",
+    "eligibility": [
+      "No current Chase checking account, closure in the past 90 days or negative-balance closure in the past three years.",
+      "One checking bonus every two years from the last offer enrollment and one per account."
+    ],
+    "lookbackMonths": 24,
+    "closeDays": 105,
+    "payoutDays": 15,
+    "payoutNote": "Within 15 days of completing the offer. Check your code for specific deadlines.",
+    "id": "chase-total",
+    "product": "Total Checking",
+    "source": "https://www.chase.com/personal/offers/chase-total-checking-account-offer",
+    "ends": "2027-01-27",
+    "feeMonthly": 15,
+    "feeNote": "First two statement periods waived. Then receive $500 in qualifying electronic deposits each period, start each day with $1,500, average $5,000 in qualifying beginning balances or link eligible checking.",
+    "tiers": [
+      {
+        "id": "400",
+        "bonus": 400,
+        "deposit": 1000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive paycheck, pension or government benefit deposits from the employer or government within 90 days of offer enrollment.",
+          "Checks, person-to-person payments, verification deposits, transfers, tax refunds, dividends, retirement distributions, direct payments, debit card transactions and wires are excluded."
+        ]
+      }
+    ],
+    "feeGuide": "https://personal.chase.com/personal/checking",
+    "dateLabel": "Coupon enrollment date"
+  },
+  "bofa": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "regionNote": "",
+    "verified": "2026-12-15",
+    "code": null,
+    "feeFreeMonths": 0,
+    "closeNote": "Keep the account open and in good standing through payment.",
+    "id": "bofa-advantage",
+    "bank": "Bank of America",
+    "provider": "bank-of-america",
+    "product": "Advantage SafeBalance Banking",
+    "source": "https://resources.bankofamerica.com/private/render-resource/740f727744834ebc9afc113707a31ed2",
+    "feeSource": "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/?request_locale=en_US",
+    "ends": "2027-01-31",
+    "enroll": "Before opening, enroll in the up-to-$500 offer through a Bank of America or Merrill associate or the offer’s own webpage. The linked PDF only explains the terms.",
+    "eligibility": [
+      "No ownership or co-ownership of Bank of America personal checking in the past 12 months.",
+      "Advantage Plus and Relationship also qualify with different fees. Family Banking, fiduciary and business accounts are excluded.",
+      "One bonus per customer and account. Cannot combine checking offers. Provide required identity and tax forms."
+    ],
+    "lookbackMonths": 0,
+    "feeMonthly": 4.95,
+    "feeNote": "Keep $500 daily, have an owner under 25 or qualify for BofA Rewards Preferred Plus or higher as an enrolled member.",
+    "closeDays": 150,
+    "payoutDays": 60,
+    "payoutNote": "The bank totals deposits at day 90 and aims to pay within the following 60 days.",
+    "tiers": [
+      {
+        "id": "100",
+        "bonus": 100,
+        "deposit": 2000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive regular income such as pay, pension or Social Security directly from the payer using your routing and account numbers within 90 days of opening.",
+          "Teller, ATM, mobile and online deposits, wires, debit card transfers and bank or brokerage transfers are excluded."
+        ],
+        "opening": 25
+      },
+      {
+        "id": "300",
+        "bonus": 300,
+        "deposit": 5000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive regular income such as pay, pension or Social Security directly from the payer using your routing and account numbers within 90 days of opening.",
+          "Teller, ATM, mobile and online deposits, wires, debit card transfers and bank or brokerage transfers are excluded."
+        ],
+        "opening": 25
+      },
+      {
+        "id": "500",
+        "bonus": 500,
+        "deposit": 10000,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 90,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Receive regular income such as pay, pension or Social Security directly from the payer using your routing and account numbers within 90 days of opening.",
+          "Teller, ATM, mobile and online deposits, wires, debit card transfers and bank or brokerage transfers are excluded."
+        ],
+        "opening": 25
+      }
+    ],
+    "waitDays": 90,
+    "waived": true
+  },
+  "pnc": {
+    "kind": "checking",
+    "verified": "2026-12-15",
+    "states": [
+      "US"
+    ],
+    "regionNote": "Offers vary by market. Confirm this product and bonus appear for your ZIP code.",
+    "lookbackMonths": 24,
+    "code": null,
+    "feeFreeMonths": 0,
+    "feeSource": "https://www.pnc.com/content/dam/pnc-com/pdf/personal/Checking/fees-vw-A.pdf",
+    "id": "pnc-wallet-100",
+    "provider": "pnc",
+    "bank": "PNC Bank",
+    "product": "Virtual Wallet",
+    "ends": "2027-01-07",
+    "source": "https://www.pnc.com/en/personal-banking/banking/checking/bonus-offer.html",
+    "enroll": "Open through the offer page or take its coupon to a branch with $25.",
+    "eligibility": [
+      "No signer may have PNC consumer checking now or have closed an account within 12 months.",
+      "No PNC consumer checking bonus as primary signer in 24 months. One reward per signer group.",
+      "Trust, estate and other specialty accounts are excluded."
+    ],
+    "feeMonthly": 7,
+    "feeNote": "Waive with $500 in qualifying Spend direct deposits per statement period, a $500 combined average monthly Spend and Reserve balance or an owner age 62+.",
+    "closeDays": 150,
+    "closeNote": "Keep the same product open until paid. Allow up to 150 days from opening.",
+    "payoutDays": 90,
+    "payoutNote": "PNC credits the reward 60 to 90 days after you qualify.",
+    "tiers": [
+      {
+        "id": "100",
+        "bonus": 100,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "days": 60,
+        "opening": 0,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Set up recurring pay, pension, Social Security or other regular income from an employer or outside agency into Spend.",
+          "Transfers, wires, cash advances and manual deposits do not count."
+        ]
+      }
+    ]
+  },
+  "key": {
+    "bank": "KeyBank",
+    "product": "Key Smart Checking",
+    "tiers": [
+      {
+        "bonus": 300,
+        "requirements": [
+          "Receive $2,000 in qualifying direct deposits within 90 days. Keep open through payment, due within 60 days of qualifying. Aim to finish by March 5."
+        ],
+        "deposit": 2000,
+        "days": 90
+      }
+    ],
+    "source": "https://www.key.com/personal/promo/checking/open-smart-300.html",
+    "ends": "2026-12-11",
+    "feeNote": "No monthly fee or minimum balance. Standard paper statements are free. Paper with check images costs $3 per statement.",
+    "feeSource": "https://www.key.com/content/dam/kco/documents/personal/key_smart_checking_fee_transparency.pdf",
+    "feeMonthly": 0,
+    "closeNote": "Keep open until paid. Confirm any early closing fee before closing.",
+    "feeGuide": "https://www.key.com/content/dam/kco/documents/personal/Key_Smart_Checking_Fee_Transparency.pdf#page=3",
+    "payoutDays": 60,
+    "reviewDay": 181
+  },
+  "citi": {
+    "kind": "checking",
+    "verified": "2026-12-15",
+    "code": null,
+    "lookbackMonths": 0,
+    "payoutDays": null,
+    "id": "citi-regular-325",
+    "provider": "citi",
+    "bank": "Citi",
+    "product": "Regular Checking",
+    "states": [
+      "US"
+    ],
+    "regionNote": "",
+    "ends": "2027-01-11",
+    "source": "https://banking.citi.com/cbol/OM/checking/direct-deposit-offer/default.htm",
+    "feeSource": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
+    "enroll": "Open and enroll at the same time through the offer page or with a Citi banker.",
+    "eligibility": [
+      "Age 18+. No Citibank consumer checking ownership in the past 365 days.",
+      "Valid W-9 or W-8BEN required. Backup withholding, Access Checking, Global Wealth at Work and Private Bank accounts are excluded.",
+      "Only one new checking offer pays. Overlapping enrollments can delay payment."
+    ],
+    "feeMonthly": 15,
+    "feeFreeMonths": 0,
+    "feeNote": "A Relationship Tier or $250 in monthly qualifying credits waives the fee. The threshold rises to $1,000 on January 1, 2027.",
+    "closeDays": 120,
+    "closeNote": "Stay open until paid. Citi may close accounts at zero for 90 days.",
+    "payoutNote": "Paid 90 to 120 calendar days after opening.",
+    "tiers": [
+      {
+        "depositKind": "none",
+        "deposit": 0,
+        "depositCount": 0,
+        "days": 90,
+        "hold": 3000,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "id": "325",
+        "bonus": 325,
+        "requirements": [
+          "Receive at least two qualifying credits totaling $3,000 within 90 days. No balance hold or payroll required.",
+          "Incoming ACH transfers from other banks count. Zelle, Venmo and PayPal payments qualify only if processed through ACH. Payroll, pension and government ACH deposits also count.",
+          "Wires, internal transfers, checks, ATM and branch deposits are excluded."
+        ]
+      }
+    ],
+    "payAt": 120
+  },
+  "schwab": {
+    "id": "schwab-starter-kit",
+    "provider": "schwab",
+    "bank": "Schwab",
+    "product": "Schwab Starter Kit",
+    "kind": "brokerage",
+    "states": [
+      "US"
+    ],
+    "regionNote": "US residents only.",
+    "ends": null,
+    "verified": "2026-12-15",
+    "source": "https://www.schwab.com/investing-starter-kit",
+    "feeSource": "https://www.schwab.com/legal/schwab-pricing-guide-for-individual-investors",
+    "code": null,
+    "enroll": "Open a Schwab One individual taxable brokerage account from the Starter Kit page. Enrollment schedules five stock purchases unless you cancel them.",
+    "eligibility": [
+      "New customers only. You cannot currently have a Schwab account except a Stock Plan Services account. Schwab does not specify whether former clients qualify.",
+      "One enrollment per client and one bonus per account. Cannot be combined with other offers.",
+      "Employees of securities regulators and exchanges are excluded."
+    ],
+    "lookbackMonths": -1,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "feeNote": "MoneyLink bank transfers are free. A full outbound brokerage asset transfer costs $50. Partial transfers are free.",
+    "closeDays": null,
+    "closeNote": "Keep the account open for the credit. Schwab states no further holding period or clawback. Canceling the orders does not forfeit the bonus.",
+    "payoutDays": null,
+    "payoutNote": "Schwab starts checking deposits two business days after opening. Expect the cash around 6 p.m. Eastern the next trading day after a qualifying deposit, or two trading days later for deposits after 8:30 p.m. Eastern.",
+    "tiers": [
+      {
+        "id": "50",
+        "bonus": 50,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 30,
+        "reward": "Stock Bonus",
+        "transfer": 50,
+        "transferCount": 1,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Deposit at least $50 in new outside assets within 30 days of enrollment. Affiliate transfers are excluded except from Schwab Retirement Plan Services.",
+          "With at least $50 in the account around 8 p.m. Eastern on the credit date, Schwab places five $10 fractional stock orders for the largest S&P 500 companies.",
+          "To keep cash, cancel all five orders in Order Status between about 8 p.m. Eastern and 9:25 a.m. Eastern the next trading day. Otherwise the orders execute shortly after the market opens."
+        ]
+      }
+    ],
+    "feeGuide": "https://www.schwab.com/node/15256",
+    "initialReserve": 50,
+    "cushion": 0
+  },
+  "wells": {
+    "bank": "Wells Fargo",
+    "product": "Everyday Checking",
+    "tiers": [
+      {
+        "bonus": 500,
+        "requirements": [
+          "Historical offer. Use the terms attached to the original enrollment."
+        ],
+        "deposit": 0,
+        "days": 0
+      }
+    ],
+    "source": "https://accountoffers.wellsfargo.com/welcomebonus/",
+    "ends": null,
+    "feeNote": "$15 per fee period. Waived for a primary owner aged 17–24 and for periods ending in the first 64 days.",
+    "feeMonthly": 15,
+    "feeSource": "https://www.wellsfargo.com/checking/everyday/",
+    "feeGuide": "https://www.wellsfargo.com/fetch-pdf?_sp=2b5b2774-68f0-4f1d-b28c-bfc6550b745c&formNumber=CNS2013&subProductCode=ANY#page=3",
+    "waived": true,
+    "cushion": 25,
+    "archiveOnly": true
+  },
+  "merchants": {
+    "bank": "First Merchants",
+    "product": "Checking",
+    "tiers": [
+      {
+        "bonus": 0,
+        "requirements": [
+          "Historical account record."
+        ],
+        "deposit": 0,
+        "days": 0
+      }
+    ],
+    "source": "https://www.firstmerchants.com/",
+    "ends": null,
+    "feeNote": "",
+    "archiveOnly": true
+  },
+  "citizens": {
+    "bank": "Citizens",
+    "product": "Student Checking + Savings",
+    "tiers": [
+      {
+        "bonus": 300,
+        "requirements": [
+          "Under 25. Use Bundle It online. One payroll deposit of at least $500 within 60 days. No signer on an existing personal account in the prior six months. Keep both positive and active through payment by April 30. Mixed screening reports."
+        ],
+        "deposit": 500,
+        "days": 60,
+        "depositKind": "single"
+      }
+    ],
+    "source": "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx",
+    "ends": "2026-12-31",
+    "feeNote": "Both monthly maintenance fees waived under 25.",
+    "positive": true,
+    "feeMonthly": 0,
+    "waived": true
+  },
+  "gw": {
+    "bank": "Goldenwest",
+    "product": "Smart Money",
+    "tiers": [
+      {
+        "bonus": 200,
+        "requirements": [
+          "Activate by Dec 31. Debit card and electronic statements earn $50. Make six outgoing debit purchases in 90 days for another $50.",
+          "Complete five Smart Money courses at 80% using your account email for $100. A separate $50 after a year with 60 transactions is excluded."
+        ],
+        "deposit": 0,
+        "days": 0
+      }
+    ],
+    "source": "https://www.gwcu.org/learn/financial-wellness/smart-money-student-promo",
+    "ends": "2026-12-31",
+    "feeNote": "Keep a $5 share. Confirm Michigan eligibility before paying $8 for the Financial Fitness Association. Allow $10 if closing in the first six months.",
+    "feeSource": "https://www.gwcu.org/save/checking/smartpay-checking/",
+    "feeMonthly": 0,
+    "share": 5
+  },
+  "community": {
+    "bank": "Community Choice",
+    "product": "Basic Checking",
+    "tiers": [
+      {
+        "bonus": 100,
+        "requirements": [
+          "Open Basic Checking with NEWPARTNER as a new member. Make 20 ordinary debit Mastercard purchases within 60 days or receive $300 total in direct deposits.",
+          "Keep the account open in good standing through the Monday after day 60."
+        ],
+        "deposit": 0,
+        "days": 60
+      }
+    ],
+    "source": "https://www.communitychoicecu.com/new-member-offer/",
+    "ends": null,
+    "feeNote": "Keep the $5 membership share. Basic Checking has no monthly fee. Use e-statements to avoid $3 paper statements. Allow $5 to close membership.",
+    "code": "NEWPARTNER",
+    "feeSource": "https://www.communitychoicecu.com/bank/checking/",
+    "feeMonthly": 0,
+    "share": 5
+  },
+  "cap": {
+    "bank": "CapEd",
+    "product": "Cash Back Rewards",
+    "tiers": [
+      {
+        "bonus": 200,
+        "requirements": [
+          "Open before December 28. One $250+ automatic payment or direct deposit must settle in 90 days. Verify any manual payment first. Verify remote membership and screening before paying."
+        ],
+        "deposit": 250,
+        "days": 90,
+        "depositKind": "single"
+      }
+    ],
+    "source": "https://capedcu.com/personal/checking/get-200-new-checking/",
+    "ends": "2026-12-27",
+    "feeNote": "$20 foundation route and $5 savings share. No monthly service fee.",
+    "feeSource": "https://capedcu.com/personal/checking/cash-back-checking/",
+    "feeMonthly": 0,
+    "share": 5
+  },
+  "fifththird": {
+    "bank": "Fifth Third",
+    "product": "Momentum Checking",
+    "ends": "2027-01-04",
+    "source": "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html",
+    "feeSource": "https://www.53.com/content/fifth-third/en/personal-banking/bank/checking-accounts/momentum-checking.html",
+    "feeMonthly": 0,
+    "feeNote": "No monthly fee or minimum balance. $5 monthly dormancy fee after 12 months without a deposit or withdrawal.",
+    "enroll": "Apply through the offer page or bring the unique offer code to a branch at opening. Confirm the $300 terms before submitting.",
+    "eligibility": [
+      "Michigan included. No existing Fifth Third deposit account or one closed in the prior 13 months. May limit one promotional offer per customer per year. No stacking. Screening unknown."
+    ],
+    "closeNote": "Keep open and in good standing until paid. Confirm the current closing fee schedule.",
+    "payoutNote": "Within 10 business days of qualifying.",
+    "checked": "2026-12-24",
+    "tiers": [
+      {
+        "bonus": 300,
+        "days": 90,
+        "deposit": 500,
+        "depositKind": "total",
+        "depositCount": 1,
+        "hold": 0,
+        "requirements": [
+          "Fund the account and receive payroll or government direct deposits totaling $500 or more within 90 days.",
+          "No balance hold stated. Check the offer code and screening before applying."
+        ]
+      }
+    ]
+  },
+  "aaacu": {
+    "bank": "Alpena Alcona Area CU",
+    "product": "Checking + 7-month certificate",
+    "source": "https://www.aaacu.com/become-a-member",
+    "ends": null,
+    "feeSource": "https://www.aaacu.com/files/aaacu24/1/file/Disclosure%20Documents%20and%20Forms/Fee%20Schedule.pdf",
+    "feeMonthly": 0,
+    "feeNote": "No monthly checking fee. $5 membership share. $5 monthly dormancy fee.",
+    "share": 5,
+    "enroll": "Confirm offer is still running. Open a new consumer membership online or at a branch.",
+    "eligibility": [
+      "Michigan residents 18+. No current membership or membership in the prior 12 months. Screening unknown."
+    ],
+    "closeNote": "Closing in the first 90 days costs $10. Stay open in good standing to certificate maturity or forfeit bonus and interest.",
+    "payoutNote": "The $250 is locked in a seven-month certificate. No early withdrawals. Count the reward as available at maturity only.",
+    "checked": "2026-12-24",
+    "tiers": [
+      {
+        "bonus": 250,
+        "days": 14,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "hold": 0,
+        "requirements": [
+          "Within 14 days open checking, get a debit card, enroll in eStatements and SavvyMoney Credit Score Solution.",
+          "No payroll or purchases required. Keep membership active until the seven-month certificate matures."
+        ]
+      }
+    ]
+  }
+}

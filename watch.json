@@ -1,0 +1,97 @@
+{
+  "checked": "2026-12-24",
+  "flags": {
+    "corner": "Listed deadline within 14 days",
+    "fourleaf": "Listed deadline within 14 days",
+    "psecu": "Listed deadline within 14 days",
+    "old": "Listed deadline within 14 days",
+    "pnc": "Listed deadline within 14 days",
+    "key": "Listed deadline passed",
+    "citizens": "Listed deadline within 14 days",
+    "gw": "Listed deadline within 14 days",
+    "cap": "Listed deadline within 14 days",
+    "fifththird": "Listed deadline within 14 days"
+  },
+  "leads": [
+    {
+      "url": "https://www.doctorofcredit.com/ia-ne-cobalt-credit-union-1200-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/san-diego-ca-mypoint-credit-union-500-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ma-fidelity-bank-up-to-250-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/il-in-branch-only-hometown-national-bank-200-checking-100-savings-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/co-only-minnequa-works-credit-union-250-business-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ca-cathedal-city-only-sun-community-federal-credit-union-250-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ct-select-counties-in-ny-only-newtown-savings-bank-nsb-500-business-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    },
+    {
+      "url": "https://www.doctorofcredit.com/ct-ma-nh-ri-brightbridge-credit-union-250-checking-bonus/",
+      "published": "2026-12-20",
+      "status": "Unverified"
+    }
+  ],
+  "feedStatus": "Read",
+  "baseline": {
+    "https://www.ccfinancial.com/75-years-of-cornerstone": "cb8b119e8f4aa72997a4979229eb25d73c618196623ba7dfe087273d40c5db0a",
+    "https://www.ccfinancial.com/assets/files/kJFoOWyF/Cornerstone%20Service%20Charges%202026.pdf": "11c64e63c962915cde9c797d4338e5247cf3e4df0bb604206a8cb2791293e23a",
+    "https://www.sofi.com/banking/checking-account/": "a9793a3c0b01d680cc70303a2b5ea46651ac5c5603d508256b4decb4b475610a",
+    "https://www.fourleaffcu.com/free-checking-account/": "f33701e475273b262f1e0e1f4f0596801cf26ee9402fbcc30dab0e3f3341ba03",
+    "https://www.fourleaffcu.com/smart-checking/": "fd62e27502e080b22553c84d310c20accbab9dd7c2248f9edc12484d955e5a50",
+    "https://go.psecu.com/promo": "f69f10a2ea2142053c7af7c5c4bab4cf1ce6feda29400ed5438715798d159a73",
+    "https://www.psecu.com/banking/checking-accounts": "594d24fc68bd0d5defed7d5ec6fee4190a3fd5e2897a68130a0c3938a4eb9026",
+    "https://www.affinityfcu.com/branch-welcome": "85cb8f83865373bbd179e82e453c6c6cf2308466ff4adfecb52cd8d2cc3f0fb9",
+    "https://www.affinityfcu.com/personal-banking/banking/checking/cash-back-debit": "9c040c546d2c90b7e4929728f3b17a3bd1a985fdd589aca064fa079a46515de8",
+    "https://www.huntington.com/checking-account-promotions-bonuses-offers": "7b5c99a9ac12752c8136fa6209d9b8fab742e5a9a210ff3392249172383211e9",
+    "https://www.huntington.com/-/media/pdf/RR5INTCHKRPAC": "9c04ae0d74fa92f0f1676f96afa36c64a1aafbd2d1d5e3fb5a9f09d2a1ee4197",
+    "https://www.oldnational.com/personal/checking/checking-offer": "0beb9c9113acef1ad2345a82bdf00dec593c7fb7c9da58faa6e545e50312f615",
+    "https://www.associatedbank.com/checking-account-bonus-offer-promotion": "12e7833d4b12488781557cecc4f4bd91f4c262ee6cd0527a06cbfe2ccc401198",
+    "https://www.associatedbank.com/deposit-account-disclosures-and-agreement": "1661adaae2604033172f722f38dfe86ee191bafdb5d919e6139fc72df9587508",
+    "https://www.chase.com/personal/offers/chase-total-checking-account-offer": "c9f2c2be077690e3fd2db202fff693dbaa7bbded0d4f19eb5e10d0065b83db69",
+    "https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf#page=3": "8c2435456e9bf08d6663d22dc17188690d1741ebfb71076a4f7164a6566ac5f7",
+    "https://resources.bankofamerica.com/private/render-resource/740f727744834ebc9afc113707a31ed2": "c11f48384f6d521128f57399326c23fe43bd80c5164d8c300f18ce66f464ee4d",
+    "https://www.bankofamerica.com/salesservices/deposits/resources/safebalance-clarity-statement/?request_locale=en_US": "38938623789d982ab74545a0b46fd2d284e206db967d1b2b9df6d42bbcd9acfd",
+    "https://www.pnc.com/en/personal-banking/banking/checking/bonus-offer.html": "1344925c8cee92f03e4d7b1706094ee0eeb0a952ff3f2ac87bb02da00535c4e0",
+    "https://www.pnc.com/content/dam/pnc-com/pdf/personal/Checking/fees-vw-A.pdf": "6f877f5df9959c57b9197c21c8abe966ed8e8c72c2453d0df662066de2ba87eb",
+    "https://www.key.com/personal/promo/checking/open-smart-300.html": "fd8c530885716e79547a644f7526e16e79830d6d1d065f332f91bc194dd72d81",
+    "https://www.key.com/content/dam/kco/documents/personal/key_smart_checking_fee_transparency.pdf": "0fb4ae8de31073d18f870e842c708232d1f4128994c5db3e6c335f88d0272b72",
+    "https://banking.citi.com/cbol/OM/checking/direct-deposit-offer/default.htm": "dc6db2e7f5bd0a263a781955d225a2926e3f6710ce531ee9b8c8305d1977dbfd",
+    "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf": "4c438675ff58e38b359f5b3067f35f33f779064d737dd64438238641ba58fc47",
+    "https://www.schwab.com/investing-starter-kit": "f50357366c13479c9c1e3f4c3720fd98bf3b4d95700998b0b8ab46a762c2bc3e",
+    "https://www.schwab.com/legal/schwab-pricing-guide-for-individual-investors": "2c33f2cf01f9a685a38047799d5c65d591f0570869ffeb27f08ec90c00badc7b",
+    "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx": "dfb0d526476aac0ca6209caf51b82f5e538acfaea50f456c4fb71e52bce8ee05",
+    "https://www.gwcu.org/learn/financial-wellness/smart-money-student-promo": "145773c66a767c5f4175f4b7ed2eb92bc55db90ffdb26fd00adeb3d96f1242df",
+    "https://www.gwcu.org/save/checking/smartpay-checking/": "4b2e85436753eebbb7136d01b0b1a7a6dea6452e5dcd47bf60a61a020e68fccc",
+    "https://www.communitychoicecu.com/new-member-offer/": "6d8f2cc53f3e226f40d1d81d557f1b2d7103921bd8877e83946f704ac9a19f4d",
+    "https://www.communitychoicecu.com/bank/checking/": "2c4f0ec350d64082ec0d8f0aa4c82ce49b8917fdeb046ce726cd889864c63806",
+    "https://capedcu.com/personal/checking/get-200-new-checking/": "0054123ed68c8bcecdf65170152acddafd49c219f951cd781a3f52f70b2b6c94",
+    "https://capedcu.com/personal/checking/cash-back-checking/": "97f273516c8dcf530a61ecd951ad44019aa2a129a4142cf2a364d213a7ff82cd",
+    "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html": "4e6d1855bc523ef7e2c1b41511f1f808869de3f02ccbe92877fe0cfad60ba262",
+    "https://www.53.com/content/fifth-third/en/personal-banking/bank/checking-accounts/momentum-checking.html": "e139117295809bc1304fc5061474a682b9e5b45d86407b1d0204729c25fa761c",
+    "https://www.aaacu.com/become-a-member": "0ac643db87f845feeb7c8d6fc38d6d32f8a4fab7f49e675eb1c04dcadec1a2ef",
+    "https://www.aaacu.com/files/aaacu24/1/file/Disclosure%20Documents%20and%20Forms/Fee%20Schedule.pdf": "d5540f34f5426335aa1f97a38444fed780d2c0d96e81635ab3de30d91367cbfe"
+  }
+}

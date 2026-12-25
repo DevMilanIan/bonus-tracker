@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.bonus
+*.backup
+private/
+dist/
+node_modules/
+*.log
+*.zip
+*.tmp
+.DS_Store

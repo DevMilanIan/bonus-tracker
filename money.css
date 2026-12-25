@@ -1,0 +1,75 @@
+[hidden]{display:none!important}
+.moneyhero{padding:21px 18px 18px;border-radius:24px;background:radial-gradient(90% 160% at 110% -45%,#54d7c0a6,transparent 76%),linear-gradient(116deg,#143434,#11292f 65%,#11252d);border:1px solid #29625f;box-shadow:inset 0 1px #97ffed17}
+.moneyhero .kicker{color:#98f0dc}.moneyhero .big,.bankamount{font-weight:740;font-size:clamp(2rem,9vw,2.68rem);letter-spacing:-.046em;line-height:1.23;margin-top:10px;overflow-wrap:anywhere}
+.moneyhero p{color:#bed8d7;font-size:.88rem;margin:5px 0 0}
+.quick,.income{display:flex;gap:8px;margin-top:17px;align-items:stretch}.quick button{flex:1;font-size:.89rem;padding:0 9px;min-height:46px;gap:5px;white-space:nowrap}
+.quick button.primary{background:#74eed0;color:#0c2d29;border-color:#aff9e7}
+.moneyhero .button{background:#ffffff0b;border-color:#ffffff30}
+.income{margin-top:10px;gap:10px}.income>div{flex:1;min-width:0;padding:15px 13px;border-radius:18px;background:linear-gradient(115deg,#192743,#192037);border:1px solid #283855}
+.income>div+div{background:linear-gradient(110deg,#2a2345,#211d37);border-color:#373152}
+.income small{display:flex;align-items:center;gap:6px;color:#c5cee5;font-weight:530}.income b{display:block;font-size:clamp(1.18rem,5.7vw,1.5rem);letter-spacing:-.038em;margin-top:6px;overflow-wrap:anywhere}
+.row .link{font-size:.86rem}.bankrow strong,.entry strong,.offerhead strong{letter-spacing:-.025em;max-width:49%;overflow-wrap:anywhere}
+.entry{gap:10px;min-height:68px}.entry .info b{font-size:.95rem}
+.txn{display:grid;place-items:center;width:33px;height:33px;border-radius:11px;background:#272b42;flex:none}
+.pay,.in{color:#75e8cd}.bonus{color:#b9a4ff}.out{color:#ffacaf}.neutral,.transfer{color:#b7cdf8}
+.qualify{display:flex;gap:10px;align-items:center}.qualify input{width:19px;min-height:19px;height:19px;margin:0;accent-color:#8877ff}
+.bankamount{font-size:1.9rem}
+.moneyjump{margin-top:14px;border:1px solid #28334d;background:#161c2c;border-radius:17px;padding:14px}
+.funds .segments{gap:0;scroll-margin-top:16px}.funds .segments button{font-size:.81rem;padding:0 4px}
+.intro{margin:13px 3px;font-weight:470;color:#b7c2d8;font-size:.95rem}
+.ranked .heading{margin:14px 1px 6px}.ranked .heading small{background:#242940;border-radius:20px;padding:2px 11px}
+.offerrow{display:flex;flex-direction:column;gap:0;text-align:left;width:100%;align-items:stretch;padding:16px;border-radius:20px;border:1px solid #2c3047;background:#171b2b;margin:0 0 11px}
+.offerhead{display:flex;align-items:center;gap:12px}.offerhead .info{flex:1;min-width:0}
+.offerhead strong{font-size:1.2rem;text-align:right;color:#ccceea}
+.offerhead strong small{display:block;font-size:.8rem;letter-spacing:normal}.fit0{border-color:#295353;background:linear-gradient(115deg,#152b31 0,#151e2e 80%)}
+.fit0 .offerhead strong{color:#72ecc5}.fit1 .offerhead strong{color:#ffd398}
+.need{margin-top:15px;font-size:.98rem;line-height:1.36;font-weight:630}
+.why{font-size:.91rem;font-weight:460;margin-top:5px;line-height:1.46;color:#b7bed3}
+.later summary{padding:13px 0;color:#b8bbd4}.fitlabel{color:#e2ceff;font-weight:660}
+@media(max-width:400px){.quick button{font-size:.85rem;padding:0 7px}.funds .box{padding:0 12px}.bankrow{gap:10px}nav button{font-size:.76rem;min-width:0;padding-inline:2px}}
+@media(max-width:357px){.quick button{padding:0 4px;font-size:.81rem}.quick button svg{display:none}.moneyhero{padding:16px 12px}.funds .segments button{font-size:.77rem;padding:0 2px}.income small{font-size:.78rem}.income>div{padding:12px 9px}.row .info b{font-size:.92rem}.row strong{font-size:.91rem}.row .info small{font-size:.81rem}}
+@media(min-width:830px){main:has(.funds){max-width:1040px}.funds{display:grid;grid-template-columns:1fr 1fr;gap:26px}.funds>div{min-width:0}.funds>div+div>.heading{margin-top:0}.moneyhero{padding:22px}}
+
+
+#toast{pointer-events:none}
+html{scroll-padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+main button,main summary{scroll-margin-bottom:12px}
+main .bankrow .link{font-size:.875rem}
+.funds .box .entry strong{font-size:.945rem}
+.funds .row .info b{word-break:normal}
+@media(max-width:370px){.funds .row .info b{font-size:.89rem}.funds .row .info small{font-size:.8rem}.funds .entry{gap:6px}.bankrow .brand{height:34px;width:34px}.bankrow strong{font-size:.87rem}}
+
+.intransit{margin:12px 0;display:flex;gap:8px;align-items:center;justify-content:space-between;border-radius:18px;padding:14px;background:linear-gradient(112deg,#2c2630,#1f1e2e);border:1px solid #554239}
+.routeinfo{display:flex;align-items:flex-start;flex-direction:column;text-align:left;gap:3px;min-width:0;overflow-wrap:anywhere}
+.routeinfo small{color:#ffd186;display:flex;align-items:center;gap:6px;font-weight:600}
+.routeinfo b{font-size:1.24rem;letter-spacing:-.03em}
+.routeinfo span{font-size:.89rem;font-weight:470;color:#d6d5e6}
+.settle{padding:0 14px;border:1px solid #4b7169;border-radius:13px;background:#223937;color:#9fefd8;font-size:.9rem}
+.reserve{margin-top:16px;border:1px solid #334053;border-radius:16px;background:linear-gradient(130deg,#182c32,#161f32);padding:13px 15px;color:#e7f5f5}
+.reshead,.resvalues,.rulelinks{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.reshead{margin:-7px 0 2px}.resvalues>div{flex:1;min-width:0}.resvalues b{display:block;color:#80eacb;font-size:clamp(1rem,5vw,1.27rem);letter-spacing:-.035em;overflow-wrap:anywhere}.resvalues b.short{color:#ffc38d}.resvalues small{color:#becddc}
+.reserve p,.offerfloor p{font-size:.89rem;margin:10px 0;color:#c4d1e3}.reserve summary,.offerfloor summary{color:#cbbfff;font-size:.9rem;min-height:32px;padding:4px 0}
+.reserve details,.offerfloor{margin:12px 0 0}.reserve details{border-top:1px solid #ffffff18;padding-top:9px}.rulelinks{flex-wrap:wrap}.rulelinks a{font-size:.87rem;padding:5px 0}
+.keepnote{color:#88dcd2}.bankrow .info small{font-size:.845rem}
+.bankrow{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:3px 12px;align-items:center}
+.bankrow .info{display:contents}.bankrow .brand{grid-column:1;grid-row:1 / span 3}.bankrow .info b{grid-column:2;grid-row:1}.bankrow>strong,.bankrow>.link{grid-column:3;grid-row:1;max-width:none}.bankrow small{grid-column:2/-1;margin:0}.bankrow>.link{font-size:.82rem}
+@media(max-width:365px){.bankrow{grid-template-columns:34px minmax(0,1fr) auto;gap:3px 7px}.bankrow .info small{font-size:.81rem}.reserve{padding:12px}}
+
+.feeactions{display:flex;align-items:center;gap:12px}
+.feeactions .link{padding:0;font-size:.91rem}
+.feesitem{border:1px solid #30364b;background:#171c2b;border-radius:16px;margin:10px 0;overflow:hidden}
+.feesitem summary{display:flex;align-items:center;gap:10px;min-height:74px;padding:12px;list-style:none}
+.feesitem summary::-webkit-details-marker{display:none}
+.feesitem summary:after{content:'+';color:#c1afea;font-size:1.2rem;font-weight:500}
+.feesitem[open] summary:after{content:'−'}
+.feesitem[open] summary{background:#1e2637}
+.feesitem summary>span:not(.brand){flex:1;min-width:0;overflow-wrap:anywhere}
+.feesitem summary small,.feerule small,.feebody>small{display:block;color:#bdc6de;font-size:.875rem;font-weight:500}
+.feesitem summary strong{color:#88eacf;font-size:.94rem;letter-spacing:-.025em}
+.feebody{padding:14px}
+.feebody .button{margin-top:12px}
+.feerule{margin:10px 0 4px;padding:9px 12px;border-radius:10px;background:#070d194a}
+.feerule p,.reserve .feerule p{margin:3px 0;color:#d0f2ec;font-size:.94rem}
+.feeterms{margin:10px 0}
+.feeterms p,.offerfloor .feeterms p,.reserve .feeterms p{font-size:1rem;color:#cbd4e6;line-height:1.45;margin:8px 0}
+@media(max-width:385px){.feesitem summary{gap:7px;padding:11px}.feesitem summary .brand{display:none}.feeactions{gap:8px}.feeactions .link{font-size:.875rem}}
