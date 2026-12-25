@@ -9,7 +9,7 @@
     "citizens": "Listed deadline within 14 days",
     "gw": "Listed deadline within 14 days",
     "cap": "Listed deadline within 14 days",
-    "fifththird": "Listed deadline within 14 days",
+    "fifththird": "Possible terms change · Listed deadline within 14 days",
     "msgcu26": "Listed deadline within 14 days"
   },
   "leads": [
@@ -899,8 +899,8 @@
         "conditions"
       ],
       "status": "Unverified",
-      "listedMax": 10000,
       "listedFunding": 1000,
+      "listedMax": 10000,
       "atMinimum": 50,
       "priority": "Conditional"
     },
@@ -1431,8 +1431,8 @@
         "restricted"
       ],
       "status": "Unverified",
-      "listedMax": 1000,
       "listedFunding": 25000,
+      "listedMax": 1000,
       "atMinimum": 100,
       "priority": "Conditional"
     },
