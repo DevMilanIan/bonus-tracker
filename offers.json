@@ -1021,11 +1021,24 @@
       {
         "bonus": 200,
         "requirements": [
-          "Open by Dec 27. One automatic payment or direct deposit of $250+ must post and settle within 90 days. Confirm remote membership and screening before paying. Manual payments may not qualify."
+            "Open by Dec 27. One direct deposit of $250+ must post and settle within 90 days. Alternatively choose the automatic payment route. Only one reward."
         ],
+          "label": "Direct deposit",
         "deposit": 250,
         "days": 90,
         "depositKind": "single"
+        },
+        {
+          "bonus": 200,
+          "label": "Automatic bill payment",
+          "summary": "One $250+ automatic payment in 90 days",
+          "deposit": 0,
+          "depositKind": "none",
+          "days": 90,
+          "requirements": [
+            "Open by Dec 27. Have one automatic payment of $250 or more post and settle within 90 days. Use an existing bill and confirm the payment method qualifies. Manual payments may not count.",
+            "Confirm eligibility before paying membership costs. This replaces the direct deposit route. Only one reward."
+          ]
       }
     ],
     "source": "https://capedcu.com/personal/checking/get-200-new-checking/",
@@ -1206,6 +1219,80 @@
         "hold": 0,
         "requirements": [
           "Register via a personal referral before joining by Dec 31. Keep the $5 savings share and membership in good standing for at least 60 days and through payment."
+        ]
+      }
+    ]
+  },
+  "sofifriend": {
+    "bank": "SoFi",
+    "product": "Friend referral + SoFi Plus",
+    "checked": "2026-12-25",
+    "ends": null,
+    "source": "https://www.sofi.com/terms-of-use/",
+    "feeSource": "https://www.sofi.com/legal/banking-fees/",
+    "feeGuide": "https://support.sofi.com/hc/en-us/articles/33190212205965-How-do-I-cancel-SoFi-Plus",
+    "dateLabel": "Registered or signed in via referral on",
+    "feeMonthly": 0,
+    "feeNote": "No bank maintenance fee or minimum balance fee. Plus bills $10 each month until canceled. The estimate includes one month. No prorated refunds.",
+    "enroll": "Use a friend's personal Bank Referral Program link. Confirm both recipient rewards before starting. The friend needs eligible checking and savings in good standing through payment.",
+    "eligibility": [
+      "Checking and Savings must be your first SoFi product. A past unsuccessful application alone does not disqualify you. Open before SoFi ends the program.",
+      "The first 20,000 qualifying referrals may receive $50 instead of $25. Remaining availability is unknown. Do not combine with the $20 opening offer. This estimate excludes extra promotions, payroll, referrer rewards and higher balance tiers."
+    ],
+    "closeNote": "Keep checking open and in good standing through both credits. No early closing fee listed. The 90-day hold is for separate balance tiers.",
+    "payoutNote": "Each credit goes to checking within seven business days of validation. Standard bonus rules allow up to 74 days after completion. Record the total actually paid.",
+    "condition": "First SoFi product only. Get a friend’s link before opening. Plus renews at $10/month.",
+    "tiers": [
+      {
+        "bonus": 75,
+        "requiredCost": 10,
+        "deposit": 0,
+        "depositCount": 0,
+        "depositKind": "none",
+        "days": 25,
+        "transfer": 10,
+        "hold": 0,
+        "summary": "$10 linked transfer + one paid month",
+        "requirements": [
+          "Open Checking and Savings through a friend’s referral first. Check that the link includes the $25 standard and $50 Plus rewards.",
+          "Starting the next day after referral login, initiate $10+ from a linked bank by ACH and get the $10 Plus payment validated by 11:59 p.m. ET on day 25. Avoid P2P and FedNow.",
+          "After validation, cancel renewal by 7:59 p.m. Pacific at least one calendar day before the next bill. Each extra month costs $10."
+        ]
+      }
+    ]
+  },
+  "cuone": {
+    "bank": "Credit Union ONE",
+    "product": "Cash Back Checking",
+    "checked": "2026-12-25",
+    "ends": null,
+    "source": "https://www.cuone.org/cash-back-checking-rewards",
+    "feeSource": "https://www.cuone.org/getmedia/ea78da09-af6b-49f7-a2d1-ee3a59bf6209/Personal-Account-Schedule-of-Fees-and-Charges.pdf",
+    "feeGuide": "https://www.cuone.org/accounts/personal-banking/checking/checking-rewards",
+    "feeMonthly": 6,
+    "waived": true,
+    "feeNote": "Checking costs $6 monthly, waived under age 25, with an incoming automatic deposit, a $500 monthly average or 15 eligible transactions. Savings costs $5 monthly, waived under 25 or with checking. Choose eStatements to avoid $2 per paper statement.",
+    "enroll": "Open a new account at a Credit Union ONE branch. Confirm membership, screening, the start date and the active offer before applying. No code or end date specified.",
+    "eligibility": [
+      "Primary cardholder only. One reward for the life of the offer. Joint owners and subsequent accounts are excluded."
+    ],
+    "closeNote": "Stay open and keep the card active through redemption. Avoid a zero balance. No early closing fee identified in the linked schedule. Confirm at the branch.",
+    "payoutNote": "The 90 days start about 2–3 business days after opening. Points are due by the fifth business day after that period. The calendar uses opening day for an earlier check-in.",
+    "waitDays": 90,
+    "condition": "Branch only. Confirm the offer and deposit rules first. Redeem points for cash after 90 days.",
+    "tiers": [
+      {
+        "bonus": 200,
+        "deposit": 0,
+        "depositKind": "count",
+        "depositCount": 1,
+        "hold": 0,
+        "days": 90,
+        "summary": "One direct deposit · No minimum listed",
+        "requirements": [
+          "Open in a branch, register for digital banking and activate the Mastercard debit card. Choose paperless statements.",
+          "Set up and receive one qualifying direct deposit within 90 days. Confirm the minimum before routing payroll.",
+          "Keep checking open and the card active. Redeem $200 in points to checking or savings and mark paid only after the cash posts."
         ]
       }
     ]

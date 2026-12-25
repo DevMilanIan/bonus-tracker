@@ -20,7 +20,8 @@ function offerIssue(o){
  for(const t of o.tiers){
   if(!record(t)||!amount(t.bonus)||t.bonus<50)return 'Each bonus must be at least $50.'
   if(!['deposit','hold','transfer','spend'].every(k=>t[k]==null||amount(t[k]))||!['days','depositCount','transactions','holdDays','holdStart','payoutDays','payAt','waitDays','retainDays'].every(k=>t[k]==null||days(t[k])))return 'Check tier amounts and time limits.'
-  if(!['total','single','each','none','review'].includes(t.depositKind)||!!t.deposit!==['total','single','each'].includes(t.depositKind))return 'Check the deposit type and total.'
+  if(!['total','single','each','count','none','review'].includes(t.depositKind)||!!t.deposit!==['total','single','each'].includes(t.depositKind)||t.depositKind==='count'&&!t.depositCount)return 'Check the deposit type and total.'
+  if(t.requiredCost!=null&&(!amount(t.requiredCost)||t.bonus-t.requiredCost<50))return 'Check the reward after required costs.'
   if(t.deposit&&(!t.depositCount||t.depositKind==='single'&&t.depositCount!==1||t.depositKind==='each'&&Math.round(100*t.deposit)%t.depositCount!==0))return 'Check the number and size of deposits.'
   if(t.payAt!=null&&t.payoutDays!=null)return 'Choose one payout timing rule per tier.'
   if(t.holdDays&&!t.hold)return 'Add the balance required for this hold.'

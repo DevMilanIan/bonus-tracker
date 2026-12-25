@@ -49,9 +49,10 @@ function payProgress(id){
  return {amount,count,nextMonth,missed,remaining:Math.max(0,sum([goal,-amount]))}
 }
 const paidIn=id=>payProgress(id).amount,gap=id=>payProgress(id).remaining
+const usesPayroll=t=>t.deposit>0||t.depositKind==='count'
 function needsPay(id){
  const p=payProgress(id)
- return tier(id).deposit>0&&(p.remaining>0||p.count>0)&&!p.missed
+ return usesPayroll(tier(id))&&(p.remaining>0||p.count>0)&&!p.missed
 }
 function canRoute(id,date=today){
  const p=payProgress(id)
@@ -79,6 +80,8 @@ function timeline(id,put){
  if(!['waiting','deferred','open','paid'].includes(status))return
  const add=(d,what,bank=false)=>{if(d)put(d,o.bank,what,(bank?'bank:':'account:')+id)}
  if(a.date){
+  if(id==='sofifriend'&&plus(a.date,21)>=today)add(plus(a.date,21),'Check Plus renewal · Cancel before the next bill')
+  if(t.depositKind==='count'&&s.wait&&status!=='paid')add(plus(a.date,s.wait),'Review reward window and redemption')
   if(t.holdDays&&(status!=='paid'||plus(a.date,s.holdEnd)>=today)){
    const start=plus(a.date,s.start-1)
    if(start>=today)add(start,'Start balance target · '+money(t.hold))
@@ -96,6 +99,7 @@ function timeline(id,put){
 }
 function obligations(o,t){
  const a=[]
+ if(t.depositKind==='count')a.push(t.depositCount+' qualifying direct deposit'+(t.depositCount===1?'':'s'))
  if(t.deposit)a.push(t.depositKind==='each'?t.depositCount+' deposits of '+money(t.deposit/t.depositCount)+' each':t.depositKind==='single'?'One '+money(t.deposit)+' direct deposit':money(t.deposit)+' payroll'+(t.depositCount>1?' over at least '+t.depositCount+' deposits':''))
  if(t.depositKind==='review')a.push('Confirm payroll rule')
  if(t.transfer)a.push(money(t.transfer)+' funding')

@@ -23,6 +23,8 @@ function room(balance,r){
  return balance===null||!r.known?null:sum([balance,-r.keep,-r.outgoing])
 }
 function feeLabel(id,r){
+ if(id==='cuone')return '$6/mo · Waived under 25'
+ if(id==='sofifriend')return 'Plus · $10/month until canceled'
  if(offers[id]?.feeMonthly==null)return 'Fee unverified'
  if(id==='wells')return money(r.fee)+' · Age waiver'
  if(id==='chase')return money(r.fee)+' · First 2 free'
@@ -128,7 +130,7 @@ function termsPreview(id,index,status){
  const r=reserve(id,{index,status})
  if(!r.known)return '<details class="offerfloor"><summary>Review minimums and fees</summary>'+reserveInfo(id,r)+sourceLinks(id)+'</details>'
  return '<details class="offerfloor"><summary>'+esc(feeLabel(id,r))+' · Keep '+money(r.keep)+' est.'+(r.share?' + '+money(r.share)+' share':'')+'</summary>'+reserveInfo(id,r)+
- '<p>'+money(r.cushion)+' cushion · '+money(r.fees)+' estimated fees. Adjust in Money after opening.</p>'+sourceLinks(id)+'</details>'
+ '<p>'+money(r.cushion)+' cushion · '+money(r.fees)+' estimated bank fees. Adjust in Money after opening.</p>'+sourceLinks(id)+'</details>'
 }
 function movementEstimate(id,amount,skip){
  const b=amountAt(id,entries()),r=reserve(id,{skip}),above=room(b,r)

@@ -125,7 +125,7 @@ function logPay(id,i){
  change(s=>{s.log[log?i:s.log.length]={id:v.id,date:v.date,amount,qualifies:qualifies()&&!!v.eligible,seq:log?(log.seq||0):++s.books.seq}})
  },log?'Save paycheck':'Log paycheck')
  function qualifies(){const k=form.elements.id.value,d=form.elements.date.value
- return !!offers[k]&&tier(k).deposit>0&&(!rec(k).date||d>=rec(k).date)&&(!due(k)||d<=due(k))}
+ return !!offers[k]&&usesPayroll(tier(k))&&(!rec(k).date||d>=rec(k).date)&&(!due(k)||d<=due(k))}
  function refresh(){
  const k=form.elements.id.value,ok=qualifies()
  form.querySelector('.qualify').hidden=!ok

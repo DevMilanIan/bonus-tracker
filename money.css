@@ -73,3 +73,10 @@ main .bankrow .link{font-size:.875rem}
 .feeterms{margin:10px 0}
 .feeterms p,.offerfloor .feeterms p,.reserve .feeterms p{font-size:1rem;color:#cbd4e6;line-height:1.45;margin:8px 0}
 @media(max-width:385px){.feesitem summary{gap:7px;padding:11px}.feesitem summary .brand{display:none}.feeactions{gap:8px}.feeactions .link{font-size:.875rem}}
+.offerfilters .segments{display:grid;grid-template-columns:1fr 1.34fr .91fr 1fr}
+.offerfilters button{min-height:44px;padding:4px 1px;font-size:clamp(.74rem,3.55vw,.89rem);line-height:1.2}
+.offerrow .attention{color:#ffc482;font-weight:620}
+.offerrow .info small{display:block;line-height:1.42;margin-top:2px}
+.offerhead strong small{color:#b6c1df}
+#details .netnote{color:#83edc8;font-weight:650}
+.offerrow:focus-visible,.segments button:focus-visible{outline:2px solid #a79dff;outline-offset:2px}

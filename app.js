@@ -19,21 +19,24 @@ const heading=(t,extra='')=>'<div class="heading"><h2>'+t+'</h2>'+extra+'</div>'
 const box=html=>'<section class="box">'+html+'</section>'
 const empty=t=>'<p class="empty">'+t+'</p>'
 function line(id,sub='',end='',name=offers[id].bank){return btn('account:'+id,mark(id)+'<span class="info"><b>'+esc(name)+'</b><small>'+esc(sub||offers[id].product)+'</small></span><strong>'+esc(end||money(prize(id)))+'</strong>','row')}
-function progress(id){let g=tier(id).deposit;if(!g)return '';let n=paidIn(id);let remaining=payProgress(id).count;return (tier(id).depositCount>1?'<small>'+remaining+' more qualifying deposits</small>':'')+'<div class="balance"><b>'+money(n)+' <span>of '+money(g)+'</span></b><b>'+Math.min(100,Math.floor(n/g*100))+'%</b></div><div class="bar"><i style="width:'+Math.min(100,n/g*100)+'%"></i></div>'}
+function progress(id){let g=tier(id).deposit;if(tier(id).depositKind==='count')return '<small>'+(tier(id).depositCount-payProgress(id).count)+' of '+tier(id).depositCount+' qualifying deposits</small>';if(!g)return '';let n=paidIn(id);let remaining=payProgress(id).count;return (tier(id).depositCount>1?'<small>'+remaining+' more qualifying deposits</small>':'')+'<div class="balance"><b>'+money(n)+' <span>of '+money(g)+'</span></b><b>'+Math.min(100,Math.floor(n/g*100))+'%</b></div><div class="bar"><i style="width:'+Math.min(100,n/g*100)+'%"></i></div>'}
 function stats(){return '<div class="stats">'+[['done','Paid',total('paid')],['waiting','Pending',total('waiting')],['active','In progress',total('open')]].map(([key,label,n])=>btn('track:'+key,'<small>'+label+'</small><b>'+money(n)+'</b>','stat')).join('')+'</div>'}
 function next(id){if(st(id)==='declined')return rec(id).note||'Declined'
  if(id==='key'&&st(id)==='open'&&gap(id))return money(paidIn(id))+' posted · '+money(gap(id))+' left'
  if(id==='hunt'&&st(id)==='waiting')return rec(id).date?'Deposits met · Check by '+fmt(plus(rec(id).date,104)):'Deposits met · Awaiting payout'
  if(id==='schwab'&&st(id)==='waiting')return 'Confirm the separate $50 reward'
  if(st(id)==='open'&&due(id)&&due(id)<today)return 'Window ended · Review qualification'
- if(st(id)==='open'&&tier(id).deposit)return needsPay(id)||payProgress(id).missed?payLeft(id)+(due(id)?' · '+fmt(due(id)):''):'Verify deposits and other terms'
+ if(st(id)==='open'&&usesPayroll(tier(id)))return needsPay(id)||payProgress(id).missed?payLeft(id)+(due(id)?' · '+fmt(due(id)):''):'Verify deposits and other terms'
+ if(st(id)==='waiting'&&id==='cuone')return 'Check for points and redeem to cash'
+ if(st(id)==='waiting'&&id==='sofifriend')return 'Confirm both credits and cancel renewal'
+ if(st(id)==='open'&&tier(id).summary)return tier(id).summary+(due(id)?' · '+fmt(due(id)):'')
  if(st(id)==='open')return obligations(offers[id],tier(id))
  if(st(id)==='waiting'&&payoutDate(id))return 'Check payout · '+fmt(payoutDate(id))
  if(st(id)==='waiting'&&!rec(id).met&&schedule(offers[id],tier(id)).delay!=null)return 'Confirm completion date for payout'
  if(st(id)==='paid')return 'Paid'+(rec(id).received?' · '+fmt(rec(id).received):'')
  return statusNames[st(id)]}
 function home(){
- const id=focus(),o=offers[id],ready=group('open').filter(k=>tier(k).deposit&&!needsPay(k)&&!payProgress(k).missed)
+ const id=focus(),o=offers[id],ready=group('open').filter(k=>usesPayroll(tier(k))&&!needsPay(k)&&!payProgress(k).missed)
  const hero=id?'<div class="hero"><div class="art"></div><div class="kicker">'+icon('bolt',17)+' NEXT PAYCHECK · 100%</div><h2>'+esc(o.bank)+'</h2><div class="reward">'+money(prize(id))+' <span>bonus</span></div><p>'+esc(payLeft(id))+(due(id)?' · '+fmt(due(id)):' in deposits')+'</p>'+progress(id)+'<div class="actions">'+btn('pay:'+id,icon('plus',19)+' Log deposit','primary')+btn('account:'+id,'Details')+'</div></div>':'<div class="hero"><div class="art"></div><div class="kicker">NEXT STEP</div><h2>'+(ready.length?'Check your progress':'No payroll due')+'</h2><p>'+(ready.length?'Review the remaining terms.':'Choose your next offer when ready.')+'</p>'+btn(ready.length?'account:'+ready[0]:'tab:offers',ready.length?'Review '+esc(offers[ready[0]].bank):'View offers','primary')+'</div>'
  let todo=ready.map(k=>line(k,next(k)))
  for(const k of group('open','waiting','paid')){
@@ -54,7 +57,7 @@ function calendar(){
  for(let id of group('open','deferred','saved','applied','waiting')){
  let a=rec(id),o=offers[id]
  if(['open','deferred'].includes(st(id))&&due(id))put(due(id),o.bank,'Estimated qualification deadline','account:'+id)
- if(st(id)==='saved'&&o.ends&&o.ends>=today)put(o.ends,o.bank,'Last day to open · Saved','account:'+id)
+ if(st(id)==='saved'&&!o.archiveOnly&&o.ends&&o.ends>=today)put(o.ends,o.bank,o.fromFirst?'First deposit due · Saved':'Last day to open · Saved','account:'+id)
  }
  for(const k of ids)timeline(k,put)
  if(['open','waiting'].includes(st('chase'))&&today<='2027-02-01')put('2027-02-01','Chase','Check statement waiver · Planning reminder','bank:chase')
@@ -92,9 +95,11 @@ function config(){
 }
 function account(id){
  const o=offers[id],a=rec(id),selected=a.tier||0,old=st(id),available=['saved','prospect','pass'].includes(old),choices={...statusNames}
- if(expired(id)&&available)delete choices.applied
- sheet(o.bank,'<p class="sub">'+esc(o.product)+(o.ends&&available?' · '+(expired(id)?'Expired ':'Open by ')+fmt(o.ends):'')+'</p>'+
- (o.tiers.length>1?select('Reward tier','tier',Object.fromEntries(o.tiers.map((t,i)=>[i,money(t.bonus)+' bonus'])),selected):'')+
+ if((expired(id)||o.archiveOnly)&&available)delete choices.applied
+ const conflict=otherRoute(id)
+ if(conflict&&available)for(const k of ['applied','open','waiting','deferred','paid'])delete choices[k]
+ sheet(o.bank,'<p class="sub">'+esc(o.product)+(o.ends&&available?' · '+(expired(id)?'Expired ':o.fromFirst?'First deposit by ':'Open by ')+fmt(o.ends):'')+'</p>'+
+ (o.tiers.length>1?select(id==='cap'?'Qualify with':'Reward tier','tier',Object.fromEntries(o.tiers.map((t,i)=>[i,t.label||money(t.bonus)+' bonus'])),id==='cap'&&available&&tab==='offers'&&filter==='free'?1:selected):'')+
  '<div id="details"></div>'+select('Status','status',choices,old)+
  '<div id="dates">'+field(o.dateLabel||'Opened on','date',a.date||'','date','max="'+today+'"')+'</div>'+
  '<div id="met">'+field(id==='hunt'?'Deposit requirement met on':'Requirements met on','met',a.met||'','date','max="'+today+'"')+'</div>'+
@@ -121,7 +126,7 @@ function account(id){
  }
  if(status==='paid'&&old!=='paid'&&!form.elements.received.value)form.elements.received.value=today;$('#paid').hidden=status!=='paid';$('#dates').hidden=!['open','waiting','deferred','paid'].includes(status);$('#met').hidden=status!=='waiting'
  const added=!!state.additions?.[id],fit=available?assessment(id,idx):null
- $('#details').innerHTML=(fit?'<div class="fitlabel">'+fitNames[fit.rank]+(added?'':' · '+esc(fit.rule))+'</div><p>'+esc(fit.reason)+'</p>':'')+'<h3>'+money(t.bonus)+' bonus</h3>'+(added?importedInfo(o,t):'')+(added?'':id==='hunt'&&status==='waiting'?'<b>Deposits met · Awaiting payout</b><p>Keep open for 90 days and through payment. Add the opening date for a payout estimate.</p>':t.deposit?'<b>'+money(t.deposit)+' in deposits'+(t.days?' · '+t.days+' days':'')+'</b>':'')+(idx===selected&&old==='open'&&t.deposit?progress(id):'')+(added?(t.requirements.length?'<details><summary>Imported terms</summary><p>'+esc(t.requirements.join('\n'))+'</p></details>':''):(id==='hunt'&&status==='waiting'?[]:[t.requirements].flat()).map(r=>'<p>'+esc(r)+'</p>').join(''))+
+ $('#details').innerHTML=(fit?'<div class="fitlabel">'+fitNames[fit.rank]+(added?'':' · '+esc(fit.rule))+'</div><p>'+esc(fit.reason)+'</p>':'')+'<h3>'+money(t.bonus)+' bonus</h3>'+netNote(t)+(added?importedInfo(o,t):'')+(added?'':id==='hunt'&&status==='waiting'?'<b>Deposits met · Awaiting payout</b><p>Keep open for 90 days and through payment. Add the opening date for a payout estimate.</p>':t.deposit?'<b>'+money(t.deposit)+' in deposits'+(t.days?' · '+t.days+' days':'')+'</b>':'')+(idx===selected&&old==='open'&&usesPayroll(t)?progress(id):'')+(added?(t.requirements.length?'<details><summary>Imported terms</summary><p>'+esc(t.requirements.join('\n'))+'</p></details>':''):(id==='hunt'&&status==='waiting'?[]:[t.requirements].flat()).map(r=>'<p>'+esc(r)+'</p>').join(''))+
 
  termsPreview(id,idx,status)+(id==='chase'&&available?'<p class="caution">Approval and screening are unconfirmed. Verify the $400 offer before applying.</p>':'')+(o.code?'<p>Code · '+esc(o.code)+'</p>':'')
  }

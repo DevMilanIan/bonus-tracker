@@ -1,4 +1,15 @@
 // Personal priorities. Bank eligibility and screening stay independent of the score.
+function otherRoute(id){
+ const alt=({sofifriend:'sofi',sofi:'sofifriend'})[id]
+ return alt&&['applied','open','waiting','deferred','paid'].includes(st(alt))?alt:null
+}
+function noPayroll(id){
+ const t=tier(id)
+ return id==='cap'||!usesPayroll(t)&&(t.depositKind==='none'||['community','gw'].includes(id))
+}
+function netNote(t){
+ return t.requiredCost?'<p class="netnote">'+money(sum([t.bonus,-t.requiredCost]))+' before tax after '+money(t.requiredCost)+' in required costs</p>':''
+}
 function assessment(id,index=rec(id).tier||0){
  const o=offers[id],t=o.tiers[index],pay=state.avg||0,cost=t.deposit||0
  const until=o.ends?Math.round((dt(o.ends)-dt(today))/86400000):Infinity
@@ -12,7 +23,16 @@ function assessment(id,index=rec(id).tier||0){
  const outOfReach=pay&&cost&&(min>pay||checks+slots>Math.floor((Math.max(0,Number.isFinite(until)?until:0)+(id==='sofi'?25:(t.days||90)))/7))
  let rank=1,rule=payrollSummary,reason=busy?'Keep payroll at '+names+'.':pay?'About '+checks+' full '+(checks===1?'check':'checks')+' at your average.':'Wait for your new take-home pay.'
  let weight=0
- if(id==='aaacu'){rank=1;rule='No payroll · $5 share';reason='Reward locked for 7 months. Confirm membership and screening.'}else if(id==='fifththird'){rank=1;rule='$500 in payroll within 90 days';reason='Check screening and offer code.'+(busy?' Payroll already committed.':'')}else if(state.additions?.[id]||o.checked){
+ if(o.condition){
+  rule=t.summary||obligations(o,t)
+  rank=historyFor(o)?2:1
+  reason=(rank===2?'Check prior account history. ':'')+o.condition
+ }else if(id==='msgcu26'){
+  rank=1;rule=['$25 checking deposit within 10 days','$25 funding + 10 debit purchases of $10+','$5 membership share'][index]
+  reason='Friend referral required before joining. Stay a member for at least 60 days.'
+ }else if(id==='schwab'){
+  rank=1;rule='$50 in outside funds within 30 days';reason='New clients only. Stock orders are automatic. Review the cancellation window.'
+ }else if(id==='aaacu'){rank=1;rule='No payroll · $5 share';reason='Reward locked for 7 months. Confirm membership and screening.'}else if(id==='fifththird'){rank=1;rule='Confirm the current offer code';reason='Previously $500 in payroll within 90 days. Verify the amount and deadline.'+(busy?' Payroll already committed.':'')}else if(state.additions?.[id]||o.checked){
   const r=reserve(id,{index}),seen=historyFor(o)
   rule=obligations(o,t)
   const risky=schedule(o,t).window===0||!r.known||t.depositKind==='review'||seen||!o.ends||!t.days
@@ -28,7 +48,7 @@ function assessment(id,index=rec(id).tier||0){
   rank=2;rule=t.bonus===350?'$500 by external transfer in one month':'Open checking · $10 to fund'
   reason='ChexSystems review confirmed. Online access to the branch offer is unclear.'
  }else if(id==='cap'){
-  rank=2;rule='One $250+ autopay or direct deposit'
+  rank=2;rule=t.summary||'One $250+ direct deposit or autopay'
   reason='Manual payments may not qualify. Confirm membership before the $20 fee.'
  }else if(id==='corner'){
   rank=1;rule='$250 in eligible deposits in 90 days'
@@ -55,25 +75,29 @@ function assessment(id,index=rec(id).tier||0){
   if(id==='pnc'&&!busy)reason+=' Confirm the offer for your ZIP.'
  }
  if(/inaccessible|change/i.test(monitor.flags?.[id])){rank=Math.max(rank,1);reason='Recheck official terms. '+reason}
- if(expired(id)){rank=3;reason='Opening window closed.'}
- const score=weight+(t.bonus-reserve(id,{index}).fees)/Math.max(1,checks||Math.ceil(cost/500))+(until<=7?30:0)+(st(id)==='saved'?15:0)
+ if(id==='sofi'&&!expired(id)){rank=Math.max(rank,1);reason='SoFi lists different deadlines. Confirm the date on your enrollment page before routing pay.'}
+ if(otherRoute(id)){rank=2;reason='Already tracking '+offers[otherRoute(id)].product+'. Review that entry first to avoid counting one account twice.'}
+ if(expired(id)||o.archiveOnly){rank=3;reason=o.archiveOnly?'Archived offer. Check current terms before applying.':'Opening window closed.'}
+ const score=weight+(t.bonus-(t.requiredCost||0)-reserve(id,{index}).fees)/Math.max(1,checks||Math.ceil(cost/500))+(until<=7?30:0)+(st(id)==='saved'?15:0)
  return {id,rank,rule,reason,score,until}
 }
 const fitNames=['Worth checking','Only if it fits','Pass for now','Expired']
 function offerCard(a){
  const {id,rank,rule,reason}=a,o=offers[id],date=o.ends?(rank===3?'Ended ':o.fromFirst?'First deposit by ':'Open by ')+fmt(o.ends,{month:'short',day:'numeric',...(dt(o.ends).getUTCFullYear()>dt(today).getUTCFullYear()?{year:'numeric'}:{})}):'No listed deadline'
- const amount=money(prize(id)),tiers=o.tiers.length
- return btn('account:'+id,'<span class="offerhead">'+mark(id)+'<span class="info"><b>'+esc(o.bank)+'</b>'+(state.additions?.[id]?'<small>'+esc(o.product)+'</small>':'')+'<small>'+esc(date)+(monitor.flags?.[id]?'<br>'+esc(monitor.flags[id]):'')+'</small></span><strong>'+amount+(tiers>1?'<small>'+tiers+' tiers</small>':'')+'</strong></span><b class="need">'+esc(rule)+'</b><span class="why">'+esc(reason)+'</span>','offerrow fit'+rank)
+ const t=tier(id),amount=money(prize(id)),tiers=o.tiers.length
+ const alert=/inaccessible|change/i.test(monitor.flags?.[id])?'Verify terms':rank!==3&&a.until<=7?(a.until===0?'Ends today':a.until===1?'Ends tomorrow':a.until+' days left'):''
+ const detail=t.requiredCost?money(sum([t.bonus,-t.requiredCost]))+' net est.':id==='cuone'?'in points':id==='cap'?'2 routes':tiers>1?tiers+' tiers':''
+ return btn('account:'+id,'<span class="offerhead">'+mark(id)+'<span class="info"><b>'+esc(o.bank)+'</b>'+(state.additions?.[id]||o.condition||id==='sofi'?'<small>'+esc(o.product)+'</small>':'')+'<small>'+esc(date)+(alert?' · <span class="attention">'+esc(alert)+'</span>':'')+'</small></span><strong>'+amount+(detail?'<small>'+esc(detail)+'</small>':'')+'</strong></span><b class="need">'+esc(rule)+'</b><span class="why">'+esc(reason)+'</span>','offerrow fit'+rank)
 }
 function browse(){
- const list=group('saved','prospect').filter(k=>!offers[k].archiveOnly&&(filter==='expired'?expired(k):!expired(k)&&(filter!=='saved'||st(k)==='saved'))).map(k=>assessment(k)).sort((a,b)=>a.rank-b.rank||b.score-a.score||a.until-b.until)
+ const list=group('saved','prospect').filter(k=>(!offers[k].archiveOnly||st(k)==='saved')&&(filter!=='free'||noPayroll(k))&&(filter==='expired'?expired(k)||offers[k].archiveOnly:!expired(k)&&!offers[k].archiveOnly&&(filter!=='saved'||st(k)==='saved'))).map(k=>assessment(k,k==='cap'&&filter==='free'?1:undefined)).sort((a,b)=>a.rank-b.rank||b.score-a.score||a.until-b.until)
  const active=payroll().sort((a,b)=>a===focus()?-1:b===focus()?1:0)
- const intro=active.length?'Payroll plan · '+active.map(k=>accountName(k)).join(', then ')+'. Prioritize offers without payroll.':'Ranked by required pay, timing, fees and screening risk.'
+ const intro=filter==='free'?'Transfers, debit purchases and membership offers. Check costs and holds before opening.':active.length?'Payroll plan · '+active.map(k=>accountName(k)).join(', then ')+'. Prioritize offers without payroll.':'Ranked by required pay, timing, fees and screening risk.'
  const sections=fitNames.map((name,i)=>{
  const rows=list.filter(x=>x.rank===i)
  if(!rows.length)return ''
  const cards=rows.map(offerCard).join('')
  return i===2&&filter==='top'?'<details class="later"><summary>'+name+' · '+rows.length+'</summary>'+cards+'</details>':'<section class="ranked">'+heading(name,'<small>'+rows.length+'</small>')+cards+'</section>'
  }).join('')
- return tabs({top:'For you',saved:'Saved',expired:'Expired'},filter,'filter')+(filter==='top'?'<p class="intro">'+esc(intro)+(monitor.checked?'<br>Source scan · '+fmt(monitor.checked)+' · Links checked automatically.':'')+'</p>':'')+(sections||empty('No offers here.'))
+ return '<div class="offerfilters">'+tabs({top:'For you',free:'No payroll',saved:'Saved',expired:'Expired'},filter,'filter')+'</div>'+(['top','free'].includes(filter)?'<p class="intro">'+esc(intro)+(filter==='top'&&monitor.checked?'<br><small>Last automated scan · '+fmt(monitor.checked)+'</small>':'')+'</p>':'')+(sections||empty(({free:'You’ve reviewed all offers without payroll.',saved:'Open an offer and choose Saved to keep it here.',expired:'No expired offers.'})[filter]||'No new offers to review.'))
 }
