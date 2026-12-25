@@ -22,7 +22,7 @@
     "membershipShare": true,
     "regionNote": "Live, work, worship, regularly do business or attend school anywhere in Michigan or in Fulton, Henry, Lucas, Ottawa, Sandusky or Wood County in Ohio. Immediate family of current members also qualifies.",
     "ends": "2026-12-31",
-    "verified": "2026-12-15",
+    "verified": "2026-12-25",
     "source": "https://www.ccfinancial.com/75-years-of-cornerstone",
     "feeSource": "https://www.ccfinancial.com/assets/files/kJFoOWyF/Cornerstone%20Service%20Charges%202026.pdf",
     "code": null,
@@ -132,7 +132,7 @@
       "US"
     ],
     "ends": "2026-12-31",
-    "verified": "2026-12-15",
+    "verified": "2026-12-25",
     "code": null,
     "lookbackMonths": -1,
     "feeMonthly": 0,
@@ -259,7 +259,8 @@
       }
     ],
     "payAt": 145,
-    "share": 5
+    "share": 5,
+    "archiveOnly": true
   },
   "affinity": {
     "kind": "checking",
@@ -416,7 +417,7 @@
     ],
     "regionNote": "Listed states qualify online. Applications are also available at Old National branches.",
     "ends": "2026-12-31",
-    "verified": "2026-12-15",
+    "verified": "2026-12-25",
     "source": "https://www.oldnational.com/personal/checking/checking-offer",
     "feeSource": "https://www.oldnational.com/personal/checking/checking-offer",
     "code": null,
@@ -577,7 +578,7 @@
       "US"
     ],
     "regionNote": "",
-    "verified": "2026-12-15",
+    "verified": "2026-12-25",
     "code": null,
     "feeFreeMonths": 2,
     "closeNote": "Keep the account open and unrestricted until the bonus posts.",
@@ -707,7 +708,7 @@
   },
   "pnc": {
     "kind": "checking",
-    "verified": "2026-12-15",
+    "verified": "2026-12-25",
     "states": [
       "US"
     ],
@@ -775,7 +776,12 @@
     "closeNote": "Keep open until paid. Confirm any early closing fee before closing.",
     "feeGuide": "https://www.key.com/content/dam/kco/documents/personal/Key_Smart_Checking_Fee_Transparency.pdf#page=3",
     "payoutDays": 60,
-    "reviewDay": 181
+    "reviewDay": 181,
+    "verified": "2026-12-25",
+    "eligibility": [
+      "Original enrollment Nov 4–Dec 11, 2026. No primary KeyBank personal checking ownership in the previous 12 months. Employees and affiliates excluded. One opening gift per person and account."
+    ],
+    "payoutNote": "Within 60 days after qualifying. The opening deadline does not shorten the deposit window for an enrolled account."
   },
   "citi": {
     "kind": "checking",
@@ -930,11 +936,25 @@
       {
         "bonus": 300,
         "requirements": [
-          "Under 25. Use Bundle It online. One payroll deposit of at least $500 within 60 days. No signer on an existing personal account in the prior six months. Keep both positive and active through payment by April 30. Mixed screening reports."
+          "Use the Student bundle while under 25. One recurring income deposit of at least $500 must post to checking within 60 days. Salary or pension can qualify.",
+          "No prior signer status on other Citizens personal checking or savings during the preceding six months for the primary signer. Keep both accounts positive, active and open through payout by Apr 30, 2027."
         ],
         "deposit": 500,
         "days": 60,
-        "depositKind": "single"
+        "depositKind": "single",
+        "depositCount": 1
+      },
+      {
+        "bonus": 400,
+        "requirements": [
+          "Use the Student bundle while under 25. One recurring income deposit of at least $500 must post to checking within 60 days. Salary or pension can qualify.",
+          "No prior signer status on other Citizens personal checking or savings during the preceding six months for the primary signer. Keep both accounts positive, active and open through payout by Apr 30, 2027.",
+          "For the extra $100, open savings the same day. Deposit $350+ in each of three consecutive months starting in December or January. End the third month with at least $1,050 in savings. This is separate from checking payroll."
+        ],
+        "deposit": 500,
+        "days": 60,
+        "depositKind": "single",
+        "depositCount": 1
       }
     ],
     "source": "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx",
@@ -942,7 +962,9 @@
     "feeNote": "Both monthly maintenance fees waived under 25.",
     "positive": true,
     "feeMonthly": 0,
-    "waived": true
+    "waived": true,
+    "verified": "2026-12-25",
+    "feeSource": "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx"
   },
   "gw": {
     "bank": "Goldenwest",
@@ -951,11 +973,12 @@
       {
         "bonus": 200,
         "requirements": [
-          "Activate by Dec 31. Debit card and electronic statements earn $50. Make six outgoing debit purchases in 90 days for another $50.",
-          "Complete five Smart Money courses at 80% using your account email for $100. A separate $50 after a year with 60 transactions is excluded."
+          "Ages 18–25. New SMART Start or SMART Pay checking with debit card and eStatements earns $50. Activate by Dec 31.",
+          "Make six outgoing debit transactions in 90 days for $50. Returns do not count.",
+          "Complete five Smart Money courses within one year of activation at 80% or better using the account email for $100."
         ],
         "deposit": 0,
-        "days": 0
+        "days": 90
       }
     ],
     "source": "https://www.gwcu.org/learn/financial-wellness/smart-money-student-promo",
@@ -963,7 +986,9 @@
     "feeNote": "Keep a $5 share. Confirm Michigan eligibility before paying $8 for the Financial Fitness Association. Allow $10 if closing in the first six months.",
     "feeSource": "https://www.gwcu.org/save/checking/smartpay-checking/",
     "feeMonthly": 0,
-    "share": 5
+    "share": 5,
+    "verified": "2026-12-25",
+    "payoutNote": "Opening and purchase rewards pay on Saturdays. Courses pay the following Monday. A separate $50 after one year requires 60 debit, credit, ACH or check transactions and good standing. It is excluded from the $200 target."
   },
   "community": {
     "bank": "Community Choice",
@@ -972,8 +997,8 @@
       {
         "bonus": 100,
         "requirements": [
-          "Open Basic Checking with NEWPARTNER as a new member. Make 20 ordinary debit Mastercard purchases within 60 days or receive $300 total in direct deposits.",
-          "Keep the account open in good standing through the Monday after day 60."
+          "Join with NEWPARTNER and open Basic Checking. Within 60 days make 20 debit or credit Mastercard transactions in any combination, or receive $300 total in direct deposits.",
+          "New members 18+ only. No stacking. Keep open in good standing through payout on the Monday following day 60."
         ],
         "deposit": 0,
         "days": 60
@@ -985,7 +1010,9 @@
     "code": "NEWPARTNER",
     "feeSource": "https://www.communitychoicecu.com/bank/checking/",
     "feeMonthly": 0,
-    "share": 5
+    "share": 5,
+    "verified": "2026-12-25",
+    "waitDays": 60
   },
   "cap": {
     "bank": "CapEd",
@@ -994,7 +1021,7 @@
       {
         "bonus": 200,
         "requirements": [
-          "Open before December 28. One $250+ automatic payment or direct deposit must settle in 90 days. Verify any manual payment first. Verify remote membership and screening before paying."
+          "Open by Dec 27. One automatic payment or direct deposit of $250+ must post and settle within 90 days. Confirm remote membership and screening before paying. Manual payments may not qualify."
         ],
         "deposit": 250,
         "days": 90,
@@ -1006,7 +1033,9 @@
     "feeNote": "$20 foundation route and $5 savings share. No monthly service fee.",
     "feeSource": "https://capedcu.com/personal/checking/cash-back-checking/",
     "feeMonthly": 0,
-    "share": 5
+    "share": 5,
+    "verified": "2026-12-25",
+    "payoutNote": "One bonus per SSN on the first new checking account. Confirmation occurs on the second-to-last day of the qualifying month. Allow up to 30 days after confirmation for payment."
   },
   "fifththird": {
     "bank": "Fifth Third",
@@ -1016,13 +1045,13 @@
     "feeSource": "https://www.53.com/content/fifth-third/en/personal-banking/bank/checking-accounts/momentum-checking.html",
     "feeMonthly": 0,
     "feeNote": "No monthly fee or minimum balance. $5 monthly dormancy fee after 12 months without a deposit or withdrawal.",
-    "enroll": "Apply through the offer page or bring the unique offer code to a branch at opening. Confirm the $300 terms before submitting.",
+    "enroll": "Confirm the $300 code and January 4 deadline on the offer. Apply through the offer page or present the unique code at the branch when opening. Older FAQ examples differ.",
     "eligibility": [
       "Michigan included. No existing Fifth Third deposit account or one closed in the prior 13 months. May limit one promotional offer per customer per year. No stacking. Screening unknown."
     ],
     "closeNote": "Keep open and in good standing until paid. Confirm the current closing fee schedule.",
     "payoutNote": "Within 10 business days of qualifying.",
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "tiers": [
       {
         "bonus": 300,
@@ -1065,6 +1094,118 @@
         "requirements": [
           "Within 14 days open checking, get a debit card, enroll in eStatements and SavvyMoney Credit Score Solution.",
           "No payroll or purchases required. Keep membership active until the seven-month certificate matures."
+        ]
+      }
+    ]
+  },
+  "psecu27": {
+    "kind": "checking",
+    "states": [
+      "US"
+    ],
+    "ends": "2027-12-31",
+    "verified": "2026-12-25",
+    "code": "PROMO300",
+    "lookbackMonths": -1,
+    "feeMonthly": 0,
+    "feeFreeMonths": 0,
+    "closeDays": null,
+    "payoutDays": null,
+    "id": "psecu-promo300-2027",
+    "provider": "psecu",
+    "bank": "PSECU",
+    "product": "New member · two $500+ paychecks",
+    "regionNote": "Applicants nationwide can join the Pennsylvania Recreation & Park Society as a Friend through PSECU. PSECU covers the dues.",
+    "source": "https://go.psecu.com/promo",
+    "feeSource": "https://www.psecu.com/banking/checking-accounts",
+    "enroll": "Start a direct application Dec 21, 2026 through Dec 31, 2027 using PROMO300. Select both Regular Share and Checking online. Confirm screening before applying.",
+    "eligibility": [
+      "U.S. residents age 18+ who are citizens or permanent residents. Apply in your own name, not through a third party.",
+      "No current general membership, closures in the past 12 months or previous new member incentive. A sole custodial account in good standing is permitted. Joint owners must open their own membership."
+    ],
+    "feeNote": "No checking maintenance fee. PSECU funds the required $5 Regular savings share.",
+    "closeNote": "Keep membership in good standing and maintain the $5 savings share through payment.",
+    "payoutNote": "PSECU reviews eligibility after day 100 and pays Regular savings by day 145 of membership. Additional verification can extend processing.",
+    "tiers": [
+      {
+        "id": "300",
+        "bonus": 300,
+        "deposit": 1000,
+        "depositKind": "each",
+        "depositCount": 2,
+        "days": 100,
+        "hold": 0,
+        "holdDays": 0,
+        "spend": 0,
+        "transactions": 0,
+        "requirements": [
+          "Open both accounts. Within 100 days receive two recurring payroll deposits of at least $500 each, payable to you as primary owner, in the new checking or savings account.",
+          "Employer pay, Social Security and pension payments qualify. Bank and person-to-person transfers do not."
+        ]
+      }
+    ],
+    "payAt": 145,
+    "share": 5,
+    "checked": "2026-12-25"
+  },
+  "msgcu26": {
+    "bank": "MSGCU",
+    "product": "Member referral required",
+    "source": "https://www.msgcu.org/Member-Referral",
+    "feeSource": "https://www.msgcu.org/files/msgcu17/1/file/Fees/Fee-Schedule.pdf",
+    "feeGuide": "https://www.msgcu.org/checking-account",
+    "checked": "2026-12-25",
+    "ends": "2026-12-31",
+    "enroll": "Register via a personal referral before joining by Dec 31. Keep the $5 savings share and membership in good standing for at least 60 days and through payment.",
+    "eligibility": [
+      "Michigan Schools and Government Credit Union. Live, work, worship or attend school in Michigan. New members 16+ only. No current membership or membership closed within 12 months. No self-referrals or business or trust accounts.",
+      "Use a genuine member referral and register online by email. The link lasts six months but the $50 promotional membership must open Oct 1–Dec 31, 2026. Screening unknown."
+    ],
+    "feeMonthly": 0,
+    "share": 5,
+    "feeNote": "Standard checking has no monthly fee or ongoing minimum. Keep the $5 primary savings share. Dormancy costs $15 per quarter starting at 12 months inactive.",
+    "closeNote": "Membership closure during the first year costs $5. Keep open in good standing for at least 60 days and until paid.",
+    "payoutNote": "Rewards go to the oldest primary share after verification. Allow two business days after confirmation. Verification can delay payment.",
+    "waitDays": 60,
+    "retainDays": 60,
+    "tiers": [
+      {
+        "bonus": 75,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 10,
+        "hold": 0,
+        "requirements": [
+          "Register via a personal referral before joining by Dec 31. Keep the $5 savings share and membership in good standing for at least 60 days and through payment.",
+          "Open standard checking and fund with $25 or more within 10 days of joining for another $25."
+        ],
+        "transfer": 25
+      },
+      {
+        "bonus": 100,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 60,
+        "hold": 0,
+        "requirements": [
+          "Register via a personal referral before joining by Dec 31. Keep the $5 savings share and membership in good standing for at least 60 days and through payment.",
+          "Open standard checking and fund with $25 or more within 10 days of joining for another $25.",
+          "For the last $25 make 10 debit purchases of $10+ each within 60 days, or receive one $100+ direct deposit in checking within 60 days."
+        ],
+        "transfer": 25,
+        "transactions": 10
+      },
+      {
+        "bonus": 50,
+        "deposit": 0,
+        "depositKind": "none",
+        "depositCount": 0,
+        "days": 60,
+        "hold": 0,
+        "requirements": [
+          "Register via a personal referral before joining by Dec 31. Keep the $5 savings share and membership in good standing for at least 60 days and through payment."
         ]
       }
     ]
